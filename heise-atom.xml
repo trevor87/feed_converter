@@ -1,0 +1,2097 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <title type="text">heise online News</title><subtitle type="html"><![CDATA[Nachrichten nicht nur aus der Welt der Computer]]></subtitle>
+    <updated>2026-12-05T10:00:00+01:00</updated>
+    <id>https://www.heise.de/rss/heise-atom.xml</id>
+    <author>
+        <name>heise online</name><uri>https://www.heise.de</uri>
+    </author>
+    
+    <link rel="self" type="application/atom+xml" href="https://www.heise.de/rss/heise-atom.xml"/>
+    <link rel="alternate" type="text/html" href="https://www.heise.de/"/>
+    <rights>Copyright (c) 2026 Heise Medien</rights>
+    
+    <entry>
+        <title type="html"><![CDATA[heise-Angebot: iX-Workshop: Schutz für M365 und Entra ID – Rechteausweitung gezielt verhindern]]></title>
+        <id>http://heise.de/-11546175</id>
+        <updated>2026-12-05T10:00:00+01:00</updated>
+        <published>2026-12-05T10:00:00+01:00</published>
+        <link href="https://www.heise.de/news/iX-Workshop-Schutz-fuer-M365-und-Entra-ID-Rechteausweitung-gezielt-verhindern-11546175.html?seite=all"/>
+        <author>
+            <name>Ilona Krause</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Lernen Sie praxisnah, wie Sie Entra ID, Microsoft 365 und hybride Infrastrukturen mit dem Tiering-Modell effektiv schützen.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/iX-Workshop-Schutz-fuer-M365-und-Entra-ID-Rechteausweitung-gezielt-verhindern-11546175.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/2/4/9/Tiering-Entra-ID-M365_ticker_1920x1080-a6611d11b764675a.png" class="webfeedsFeaturedVisual" alt="Horizontal dreigeteilte Pyramide, die Ebenen von oben nach unten in rot, gelb und grün vor einer Wolke" /></a></p><p>Lernen Sie praxisnah, wie Sie Entra ID, Microsoft 365 und hybride Infrastrukturen mit dem Tiering-Modell effektiv schützen.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[KI vor Gericht und Sonys Echtheitszertifikat – Fotonews der Woche 49/26]]></title>
+        <id>http://heise.de/-11549839</id>
+        <updated>2026-12-05T10:00:00+01:00</updated>
+        <published>2026-12-05T10:00:00+01:00</published>
+        <link href="https://www.heise.de/news/KI-vor-Gericht-und-Sonys-Echtheitszertifikat-Fotonews-der-Woche-49-26-11549839.html?seite=all"/>
+        <author>
+            <name>Thomas Hoffmann</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Deutsche Fotografen verklagen Stability AI, Sony will echte Fotos schützen, Fujifilm bringt die X-T6 und Nikon die Z70 mit 41 Megapixeln.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/KI-vor-Gericht-und-Sonys-Echtheitszertifikat-Fotonews-der-Woche-49-26-11549839.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/1/0/0/generated-image-1__4_-02f5afb892e3e585.png" class="webfeedsFeaturedVisual" alt="Eine weibliche Skulptur mit verbundenen Augen hält eine Kamera und eine Waage." /></a></p><p>Deutsche Fotografen verklagen Stability AI, Sony will echte Fotos schützen, Fujifilm bringt die X-T6 und Nikon die Z70 mit 41 Megapixeln.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Developer-Häppchen: Laravel wagt Rust, Next.js legt beim Build-Tempo zu]]></title>
+        <id>http://heise.de/-11548021</id>
+        <updated>2026-12-05T08:17:00+01:00</updated>
+        <published>2026-12-05T08:17:00+01:00</published>
+        <link href="https://www.heise.de/news/Developer-Haeppchen-Laravel-wagt-Rust-Next-js-legt-beim-Build-Tempo-zu-11548021.html?seite=all"/>
+        <author>
+            <name>Maika Möbus</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Kleine, aber interessante Meldungshäppchen vom News-Buffet zu Quarkus, Bio7, Next.js, Python Software Foundation, Rancher, Laravel, CMake, PyPy und Routebase.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Developer-Haeppchen-Laravel-wagt-Rust-Next-js-legt-beim-Build-Tempo-zu-11548021.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/1/8/0/shutterstock_1308890458-62e2324ee1b8ebf8.jpeg" class="webfeedsFeaturedVisual" alt="Verschiedene mexikanische Speisen und Zutaten auf einem Tisch" /></a></p><p>Kleine, aber interessante Meldungshäppchen vom News-Buffet zu Quarkus, Bio7, Next.js, Python Software Foundation, Rancher, Laravel, CMake, PyPy und Routebase.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Dunst und Strukturen: Die Bilder der Woche 49]]></title>
+        <id>http://heise.de/-11547246</id>
+        <updated>2026-12-05T08:00:00+01:00</updated>
+        <published>2026-12-05T08:00:00+01:00</published>
+        <link href="https://www.heise.de/news/Dunst-und-Strukturen-Die-Bilder-der-Woche-49-11547246.html?seite=all"/>
+        <author>
+            <name> Hendrik Vatheuer</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Von vernebelten Deichen bis zu filigranen Mustern: Diese Woche beeindrucken Stille, Struktur und besondere Lichtstimmungen.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Dunst-und-Strukturen-Die-Bilder-der-Woche-49-11547246.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/7/8/6/2811_Wetterwechsel-51d9abe0fa38d720.jpeg" class="webfeedsFeaturedVisual" alt="Felsen und Bäume im Nebel" /></a></p><p>Von vernebelten Deichen bis zu filigranen Mustern: Diese Woche beeindrucken Stille, Struktur und besondere Lichtstimmungen.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Nach OpenProject jetzt BlueSpice: Bund kann Jira und Confluence ablösen]]></title>
+        <id>http://heise.de/-11550273</id>
+        <updated>2026-12-05T08:00:00+01:00</updated>
+        <published>2026-12-05T08:00:00+01:00</published>
+        <link href="https://www.heise.de/news/BlueSpice-wird-Wiki-Plattform-des-Bundes-11550273.html?seite=all"/>
+        <author>
+            <name>Kornelius Kindermann</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Confluence und Jira Data Center laufen im März 2029 aus. Das ITZBund baut beim Wissensmanagement der Behörden jetzt auf BlueSpice.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/BlueSpice-wird-Wiki-Plattform-des-Bundes-11550273.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/3/1/9/shutterstock_580970338-46ec23de0a343356.jpeg" class="webfeedsFeaturedVisual" alt="Eine Lupe im Vordergrund zeigt die Wikipedia Grafik aus Puzzlebausteinen vergrößert." /></a></p><p>Confluence und Jira Data Center laufen im März 2029 aus. Das ITZBund baut beim Wissensmanagement der Behörden jetzt auf BlueSpice.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Smart-TVs: So sammeln die Geräte Daten, so verhindern Sie es | c’t uplink]]></title>
+        <id>http://heise.de/-11549198</id>
+        <updated>2026-12-05T06:30:00+01:00</updated>
+        <published>2026-12-05T06:30:00+01:00</published>
+        <link href="https://www.heise.de/news/Smart-TVs-So-sammeln-die-Geraete-Daten-so-verhindern-Sie-es-c-t-uplink-11549198.html?seite=all"/>
+        <author>
+            <name>Greta Friedrich</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Smart TVs sind bequeme Streaming-Zentralen und gierige Datenkraken zugleich. Im c’t uplink diskutieren wir, wie man das Beste aus aktuellen Modellen herausholt.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Smart-TVs-So-sammeln-die-Geraete-Daten-so-verhindern-Sie-es-c-t-uplink-11549198.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/7/7/6/Zeichenfla__che_3.3.1-e14601883d0ab564.jpeg" class="webfeedsFeaturedVisual" alt="Aufmacherbild c&#39;t uplink zeigt Redakteur mit externen Datenträgern in der Hand" /></a></p><p>Smart TVs sind bequeme Streaming-Zentralen und gierige Datenkraken zugleich. Im c’t uplink diskutieren wir, wie man das Beste aus aktuellen Modellen herausholt.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Vögel beobachten vom Sofa: Die besten Futterhäuser & Nistkästen mit Kamera]]></title>
+        <id>http://heise.de/-11550167</id>
+        <updated>2026-12-04T20:00:00+01:00</updated>
+        <published>2026-12-04T20:00:00+01:00</published>
+        <link href="https://www.heise.de/bestenlisten/testsieger/voegel-beobachten-vom-sofa-die-besten-futterhaeuser-und-nistkaesten-mit-kamera/1zfv3b1?seite=all"/>
+        <summary type="html"><![CDATA[Ein Vogelhaus oder Futterhaus mit Kamera bringt das Gartenleben live aufs Smartphone: mit Livestream, KI-Vogelerkennung oder zum Selberbauen.]]></summary>
+        <content type="html"><![CDATA[<p>Ein Vogelhaus oder Futterhaus mit Kamera bringt das Gartenleben live aufs Smartphone: mit Livestream, KI-Vogelerkennung oder zum Selberbauen.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Quantensichere Kryptografie: Projekte beschleunigen Umstieg]]></title>
+        <id>http://heise.de/-11549890</id>
+        <updated>2026-12-04T18:12:00+01:00</updated>
+        <published>2026-12-04T18:12:00+01:00</published>
+        <link href="https://www.heise.de/news/Nach-NSA-Warnung-Zahlreiche-Projekte-beschleunigen-PQC-Migration-erheblich-11549890.html?seite=all"/>
+        <author>
+            <name>Sylvester Tremmel</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Aus akutem Misstrauen gegenüber gängigen kryptografischen Verfahren forcieren viele Projekte ihren Umstieg auf quantensichere Alternativen.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Nach-NSA-Warnung-Zahlreiche-Projekte-beschleunigen-PQC-Migration-erheblich-11549890.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/1/2/6/shutterstock_1873734748-cebe7ed9c849b558.jpeg" class="webfeedsFeaturedVisual" alt="Ein leuchtendes Schlüsselloch auf einem digitalen Raster aus Binärcodes mit vertikalen Lichtstrahlen" /></a></p><p>Aus akutem Misstrauen gegenüber gängigen kryptografischen Verfahren forcieren viele Projekte ihren Umstieg auf quantensichere Alternativen.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Ausfall bei Handyticket.de dauert an: Nun sollen PDFs verschickt werden]]></title>
+        <id>http://heise.de/-11549653</id>
+        <updated>2026-12-04T17:44:00+01:00</updated>
+        <published>2026-12-04T17:44:00+01:00</published>
+        <link href="https://www.heise.de/news/Ausfall-bei-Handyticket-de-dauert-an-Nun-sollen-PDFs-verschickt-werden-11549653.html?seite=all"/>
+        <author>
+            <name>Ben Schwan</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Seit letzter Woche ist das Angebot der Init Cloud Solutions, vormals HanseCom, nicht zu nutzen. Nun ist ein Workaround geplant. Ungeklärt bleiben Kündigungen.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Ausfall-bei-Handyticket-de-dauert-an-Nun-sollen-PDFs-verschickt-werden-11549653.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/0/0/5/ditcketapp_effekt_glitch-63b353e58a241989.png" class="webfeedsFeaturedVisual" alt="Gerade weder schnell noch ein Weg zur Fahrkarte: Deutschlandticket-App von Init Cloud Solutions" /></a></p><p>Seit letzter Woche ist das Angebot der Init Cloud Solutions, vormals HanseCom, nicht zu nutzen. Nun ist ein Workaround geplant. Ungeklärt bleiben Kündigungen.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[19.830 Euro Schaden: DSGVO-Urteil zu E-Mail-Verschlüsselung bei Rechnungen]]></title>
+        <id>http://heise.de/-11550243</id>
+        <updated>2026-12-04T17:34:00+01:00</updated>
+        <published>2026-12-04T17:34:00+01:00</published>
+        <link href="https://www.heise.de/news/19-830-Euro-Schadenersatz-wegen-reiner-TLS-Verschluesselung-bei-Rechnungs-E-Mail-11550243.html?seite=all"/>
+        <author>
+            <name>Stefan Krempl</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Das Landgericht Frankenthal hat entschieden, dass TLS-Verschlüsselung bei fünfstelligen Rechnungsbeträgen nicht ausreicht. Das Unternehmen haftet.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/19-830-Euro-Schadenersatz-wegen-reiner-TLS-Verschluesselung-bei-Rechnungs-E-Mail-11550243.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/3/0/4/shutterstock_2291389825-5b8220fc2c20325a.jpeg" class="webfeedsFeaturedVisual" alt="Hände tippen auf einer Laptop-Tastatur, darüber schweben digitale E-Mail-Symbole." /></a></p><p>Das Landgericht Frankenthal hat entschieden, dass TLS-Verschlüsselung bei fünfstelligen Rechnungsbeträgen nicht ausreicht. Das Unternehmen haftet.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[iPhone Duo: 400.000 optimierte Apps – kommt jetzt Bewegung rein?]]></title>
+        <id>http://heise.de/-11550120</id>
+        <updated>2026-12-04T17:01:00+01:00</updated>
+        <published>2026-12-04T17:01:00+01:00</published>
+        <link href="https://www.heise.de/news/iPhone-Duo-400-000-optimierte-Apps-kommt-jetzt-Bewegung-rein-11550120.html?seite=all"/>
+        <author>
+            <name>Malte Kirchner</name>
+        </author>
+        
+        <summary type="html"><![CDATA[400.000 Apps sollen für Apples faltbares iPhone Duo optimiert sein, doch wichtige Apps wie Microsoft Teams zeigen weiterhin schwarze Balken.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/iPhone-Duo-400-000-optimierte-Apps-kommt-jetzt-Bewegung-rein-11550120.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/2/4/2/teamsbalken-c2b90a39be386655.jpeg" class="webfeedsFeaturedVisual" alt="Ein iPhone Duo zeigt eine geöffnete App mit diversen Symbolen und Menüpunkten auf dem Bildschirm." /></a></p><p>400.000 Apps sollen für Apples faltbares iPhone Duo optimiert sein, doch wichtige Apps wie Microsoft Teams zeigen weiterhin schwarze Balken.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Wie findet man das beste lokale KI-Modell? | c't 3003]]></title>
+        <id>http://heise.de/-11550142</id>
+        <updated>2026-12-04T17:00:00+01:00</updated>
+        <published>2026-12-04T17:00:00+01:00</published>
+        <link href="https://www.heise.de/news/Wie-findet-man-das-beste-lokale-KI-Modell-c-t-3003-11550142.html?seite=all"/>
+        <author>
+            <name>Jan-Keno Janssen</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Immer mehr (lokale) Modelle, immer weniger Überblick: GiraffeBench 1.0 von c’t 3003 hilft bei der schnellen Qualitätseinschätzung.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Wie-findet-man-das-beste-lokale-KI-Modell-c-t-3003-11550142.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/2/5/3/3003_Thumb_Giraffenbench_v3-59166a31cba76a70.png" class="webfeedsFeaturedVisual" alt="Jan-Keno und ein paar Giraffen und giraffen-ähnliche Wesen" /></a></p><p>Immer mehr (lokale) Modelle, immer weniger Überblick: GiraffeBench 1.0 von c’t 3003 hilft bei der schnellen Qualitätseinschätzung.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[heise+ | Kryptografie im KI-Zeitalter: Was hinter der aktuellen Panik steckt]]></title>
+        <id>http://heise.de/-11547702</id>
+        <updated>2026-12-04T17:00:00+01:00</updated>
+        <published>2026-12-04T17:00:00+01:00</published>
+        <link href="https://www.heise.de/hintergrund/Kryptografie-im-KI-Zeitalter-Was-hinter-der-aktuellen-Panik-steckt-11547702.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"/>
+        <author>
+            <name>Wilhelm Drehling</name>
+        </author>
+        
+        <summary type="html"><![CDATA[In der Welt der Kryptografie herrscht gerade Chaos, Gerüchte um geknackte Verfahren machen die Runde. Wir geben einen Überblick über die ungewöhnliche Lage.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/hintergrund/Kryptografie-im-KI-Zeitalter-Was-hinter-der-aktuellen-Panik-steckt-11547702.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/0/2/0/2024-03-15-Bing_Designer-Schutz-2-2160px-0af24aa655f5550d.png" class="webfeedsFeaturedVisual" alt="Ein Laptop mit einem Schutzschild auf dem Bildschirm" /></a></p><p>In der Welt der Kryptografie herrscht gerade Chaos, Gerüchte um geknackte Verfahren machen die Runde. Wir geben einen Überblick über die ungewöhnliche Lage.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[EU-Kommission will Zölle auf E-Autos im Handel mit Großbritannien abwenden]]></title>
+        <id>http://heise.de/-11550124</id>
+        <updated>2026-12-04T16:43:00+01:00</updated>
+        <published>2026-12-04T16:43:00+01:00</published>
+        <link href="https://www.heise.de/news/EU-Kommission-will-Zoelle-auf-E-Autos-im-Handel-mit-Grossbritannien-abwenden-11550124.html?seite=all"/>
+        <author>
+            <name>Florian Pillau</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Ab Januar drohen zehn Prozent Zoll auf E-Autos zwischen EU und UK. Die Kommission will Herstellern den Nachweis der Batterieherkunft befristet erleichtern.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/EU-Kommission-will-Zoelle-auf-E-Autos-im-Handel-mit-Grossbritannien-abwenden-11550124.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/2/4/4/shutterstock_1745559233-75ba59ee87539fa5.jpeg" class="webfeedsFeaturedVisual" alt="Hände halten ein Smartphone mit einer Ladeanzeige und einem Auto-Symbol vor einem Auto" /></a></p><p>Ab Januar drohen zehn Prozent Zoll auf E-Autos zwischen EU und UK. Die Kommission will Herstellern den Nachweis der Batterieherkunft befristet erleichtern.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[EU Kids Act: Irischer Kompromiss plant nächtliche Sperre für Jugendliche]]></title>
+        <id>http://heise.de/-11550128</id>
+        <updated>2026-12-04T16:31:00+01:00</updated>
+        <published>2026-12-04T16:31:00+01:00</published>
+        <link href="https://www.heise.de/news/EU-Kids-Act-Irischer-Kompromiss-plant-naechtliche-Sperre-fuer-Jugendliche-11550128.html?seite=all"/>
+        <author>
+            <name>Stefan Krempl</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Die irische Ratspräsidentschaft legt einen Kompromiss zum EU Kids Act vor: nächtliche Sperrstunde für soziale Medien und strengere KI-Regeln.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/EU-Kids-Act-Irischer-Kompromiss-plant-naechtliche-Sperre-fuer-Jugendliche-11550128.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/2/4/6/shutterstock_2229886135-8f575ba92b1abfad.jpeg" class="webfeedsFeaturedVisual" alt="Ein Mensch liegt im Bett und schaut auf ein Smartphone." /></a></p><p>Die irische Ratspräsidentschaft legt einen Kompromiss zum EU Kids Act vor: nächtliche Sperrstunde für soziale Medien und strengere KI-Regeln.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Motorola Edge 70 Plus im Test: 200-MP-Kamera und großer Akku für 399 Euro]]></title>
+        <id>http://heise.de/-11550110</id>
+        <updated>2026-12-04T16:00:00+01:00</updated>
+        <published>2026-12-04T16:00:00+01:00</published>
+        <link href="https://www.heise.de/bestenlisten/testbericht/motorola-edge-70-plus-im-test-200-mp-kamera-und-grosser-akku-fuer-399-euro/nkp27vd?seite=all"/>
+        <summary type="html"><![CDATA[Das Edge 70 Plus überzeugt mit hellem Display und guten Fotos. Doch Ultraweitwinkel, Telekamera und Schutz vor Untertauchen fehlen. Lohnt es sich trotzdem?]]></summary>
+        <content type="html"><![CDATA[<p>Das Edge 70 Plus überzeugt mit hellem Display und guten Fotos. Doch Ultraweitwinkel, Telekamera und Schutz vor Untertauchen fehlen. Lohnt es sich trotzdem?</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Aufschub beim CO2-Faktor für PHEV könnte Marken aus Deutschland und China nützen]]></title>
+        <id>http://heise.de/-11549928</id>
+        <updated>2026-12-04T16:00:00+01:00</updated>
+        <published>2026-12-04T16:00:00+01:00</published>
+        <link href="https://www.heise.de/news/Aufschub-beim-CO2-Faktor-fuer-PHEV-koennte-Marken-aus-Deutschland-und-China-nuetzen-11549928.html?seite=all"/>
+        <author>
+            <name>Florian Pillau</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Dass für PHEV ab 80 km E-Reichweite der Utility-Factor bis 2030 gelten soll, könnte vor allem deutschen Premiummarken und chinesischen Autoherstellern nützen.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Aufschub-beim-CO2-Faktor-fuer-PHEV-koennte-Marken-aus-Deutschland-und-China-nuetzen-11549928.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/1/4/5/Opel_Astra_PHEV-06f190640709f5b7.jpeg" class="webfeedsFeaturedVisual" alt="Opel Astra PHEV" /></a></p><p>Dass für PHEV ab 80 km E-Reichweite der Utility-Factor bis 2030 gelten soll, könnte vor allem deutschen Premiummarken und chinesischen Autoherstellern nützen.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[KI-Brillen: Meta kooperiert mit deutschem Blindverband]]></title>
+        <id>http://heise.de/-11549987</id>
+        <updated>2026-12-04T15:22:00+01:00</updated>
+        <published>2026-12-04T15:22:00+01:00</published>
+        <link href="https://www.heise.de/news/KI-Brillen-Meta-kooperiert-mit-deutschem-Blindverband-11549987.html?seite=all"/>
+        <author>
+            <name>Tomislav  Bezmalinović</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Der Deutsche Blinden- und Sehbehindertenverband will gemeinsam mit Meta den praktischen Nutzen von KI-Brillen untersuchen.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/KI-Brillen-Meta-kooperiert-mit-deutschem-Blindverband-11549987.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/1/7/5/shutterstock_2397215569-7b8dcf5e6fb89ba5.jpeg" class="webfeedsFeaturedVisual" alt="Nahaufnahme einer schwarzen Ray-Ban-Meta-Smart-Brille mit integrierter Kamera im Brillenrahmen und verspiegelten Gläsern auf einem Holztisch." /></a></p><p>Der Deutsche Blinden- und Sehbehindertenverband will gemeinsam mit Meta den praktischen Nutzen von KI-Brillen untersuchen.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Speicherkrise: Smartphones und PCs werden 2027 laut IDC noch teurer]]></title>
+        <id>http://heise.de/-11549946</id>
+        <updated>2026-12-04T15:15:00+01:00</updated>
+        <published>2026-12-04T15:15:00+01:00</published>
+        <link href="https://www.heise.de/news/Speicherkrise-Smartphones-und-PCs-werden-2027-laut-IDC-noch-teurer-11549946.html?seite=all"/>
+        <author>
+            <name>Andreas Floemer</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Die Speicherkrise soll den PC- und Smartphonemarkt auch im nächsten Jahr fest im Griff haben. IDC prognostiziert zweistellige Rückgänge und höhere Preise.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Speicherkrise-Smartphones-und-PCs-werden-2027-laut-IDC-noch-teurer-11549946.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/1/5/4/Aufmacher_jpg-6301535d46358a1b-6efd4fc0b2c95bd9-1-afe1e53558259db0-b592cf3b82d3bf1c.jpeg" class="webfeedsFeaturedVisual" alt="Drei Smartphones liegen nah beieinander auf einer rauen Oberfläche" /></a></p><p>Die Speicherkrise soll den PC- und Smartphonemarkt auch im nächsten Jahr fest im Griff haben. IDC prognostiziert zweistellige Rückgänge und höhere Preise.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[KI-Update Deep-Dive: Lokale KI-Modelle selbst betreiben]]></title>
+        <id>http://heise.de/-11544266</id>
+        <updated>2026-12-04T15:00:00+01:00</updated>
+        <published>2026-12-04T15:00:00+01:00</published>
+        <link href="https://www.heise.de/news/KI-Update-Deep-Dive-Lokale-KI-Modelle-selbst-betreiben-11544266.html?seite=all"/>
+        <author>
+            <name>Isabel Grünewald</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Wer sensible Daten oder eigenen Quellcode nicht an Cloud-Anbieter in den USA oder China schicken will, kann KI-Modelle auch auf eigener Hardware laufen lassen.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/KI-Update-Deep-Dive-Lokale-KI-Modelle-selbst-betreiben-11544266.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/1/2/9/3/KIupdate_Titel_122023-40c6bd56627dea8a.jpeg" class="webfeedsFeaturedVisual" alt="KI-Update-Logo" /></a></p><p>Wer sensible Daten oder eigenen Quellcode nicht an Cloud-Anbieter in den USA oder China schicken will, kann KI-Modelle auch auf eigener Hardware laufen lassen.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Datenabfluss bei Verivox: Persönliche Daten und IBANs entwendet]]></title>
+        <id>http://heise.de/-11549882</id>
+        <updated>2026-12-04T14:27:00+01:00</updated>
+        <published>2026-12-04T14:27:00+01:00</published>
+        <link href="https://www.heise.de/news/Cyberangriff-auf-Verivox-Angreifer-erbeuten-auch-Bankverbindungen-11549882.html?seite=all"/>
+        <author>
+            <name>Alexander Preczek</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Bei einem Cyberangriff auf Verivox haben Unbekannte auch Bankverbindungen entwendet. Wie viele Kunden betroffen sind, lässt das Unternehmen offen.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Cyberangriff-auf-Verivox-Angreifer-erbeuten-auch-Bankverbindungen-11549882.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/1/2/2/shutterstock_2402114883-1477bf50b9d1c602.jpeg" class="webfeedsFeaturedVisual" alt="Ein Smartphone zeigt im App Store die Verivox-App mit einer Person im Vordergrund" /></a></p><p>Bei einem Cyberangriff auf Verivox haben Unbekannte auch Bankverbindungen entwendet. Wie viele Kunden betroffen sind, lässt das Unternehmen offen.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Google Pillowfort: KI-Tool macht Spieleentwicklung zum Kinderspiel]]></title>
+        <id>http://heise.de/-11549866</id>
+        <updated>2026-12-04T14:01:00+01:00</updated>
+        <published>2026-12-04T14:01:00+01:00</published>
+        <link href="https://www.heise.de/news/Google-Pillowfort-KI-Tool-macht-Spieleentwicklung-zum-Kinderspiel-11549866.html?seite=all"/>
+        <author>
+            <name>Malte Kirchner</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Das experimentelle Web-Tool Pillowfort, das Anfang Dezember vorgestellt wurde, macht aus wenigen Sätzen lauffähige Spiele. EU-Nutzer sind vorerst außen vor.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Google-Pillowfort-KI-Tool-macht-Spieleentwicklung-zum-Kinderspiel-11549866.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/1/1/4/CleanShot_2026-12-04_at_13.49.40-92dd1d3bdc733881.jpeg" class="webfeedsFeaturedVisual" alt="Eine Spielszene in einer bunten Fantasiewelt mit schwebenden Plattformen und Figuren" /></a></p><p>Das experimentelle Web-Tool Pillowfort, das Anfang Dezember vorgestellt wurde, macht aus wenigen Sätzen lauffähige Spiele. EU-Nutzer sind vorerst außen vor.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[heise-Angebot: iX-Workshop: Industrial Security nach IEC 62443 – Ein Praxisleitfaden]]></title>
+        <id>http://heise.de/-11533426</id>
+        <updated>2026-12-04T14:00:00+01:00</updated>
+        <published>2026-12-04T14:00:00+01:00</published>
+        <link href="https://www.heise.de/news/iX-Workshop-Industrial-Security-nach-IEC-62443-Ein-Praxisleitfaden-11533426.html?seite=all"/>
+        <author>
+            <name>Ilona Krause</name>
+        </author>
+        
+        <summary type="html"><![CDATA[IEC 62443 für industrielle Automatisierungs- und Steuerungssysteme – Wie Sie Ihre Produktentwicklung von Anfang an sicher und normenkonform gestalten.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/iX-Workshop-Industrial-Security-nach-IEC-62443-Ein-Praxisleitfaden-11533426.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/5/7/9/7/Standard-IEC-62443-Industrial-Security_Ticker-Header-16-9-83945ac7315ce442.png" class="webfeedsFeaturedVisual" alt="iX-Workshop: KRITIS-Anforderungen in der Praxis" /></a></p><p>IEC 62443 für industrielle Automatisierungs- und Steuerungssysteme – Wie Sie Ihre Produktentwicklung von Anfang an sicher und normenkonform gestalten.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[#TGIQF: Das kleine Quiz rund um Nano]]></title>
+        <id>http://heise.de/-11548011</id>
+        <updated>2026-12-04T13:50:00+01:00</updated>
+        <published>2026-12-04T13:50:00+01:00</published>
+        <link href="https://www.heise.de/news/TGIQF-Das-kleine-Quiz-rund-um-Nano-11548011.html?seite=all"/>
+        <author>
+            <name>Markus Will</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Die Nanotechnik ist aus der Wissenschaft und Technik nicht mehr wegzudenken. Ein kleines Quiz über sehr kleine Dimensionen. Knobeln Sie mit! ]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/TGIQF-Das-kleine-Quiz-rund-um-Nano-11548011.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/1/7/5/Overlay_TGIQF_1__55_-abb57886cfe4955d.png" class="webfeedsFeaturedVisual" alt="Farbige Rasterelektronenmikroskop-Aufnahme von Kristallen." /></a></p><p>Die Nanotechnik ist aus der Wissenschaft und Technik nicht mehr wegzudenken. Ein kleines Quiz über sehr kleine Dimensionen. Knobeln Sie mit! </p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Ausprobiert: Das kann Apples HomeView – und das nicht]]></title>
+        <id>http://heise.de/-11539891</id>
+        <updated>2026-12-04T13:40:00+01:00</updated>
+        <published>2026-12-04T13:40:00+01:00</published>
+        <link href="https://www.heise.de/news/Ausprobiert-Das-kann-Apples-HomeView-und-das-nicht-11539891.html?seite=all"/>
+        <author>
+            <name>Ben Schwan</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Noch ist Apples Smart-Home-Hub nicht in der EU erhältlich. Wir konnten bereits einen Blick auf ein US-Modell werfen – und seine Vor- und Nachteile.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Ausprobiert-Das-kann-Apples-HomeView-und-das-nicht-11539891.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/9/0/6/6/aufmacher-1795976188367-0bd1c3a2da879d86.png" class="webfeedsFeaturedVisual" alt="Frau sitzt am Tisch und schreibt in ein Notizbuch, daneben steht ein Apple HomeView" /></a></p><p>Noch ist Apples Smart-Home-Hub nicht in der EU erhältlich. Wir konnten bereits einen Blick auf ein US-Modell werfen – und seine Vor- und Nachteile.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Proxmox Datacenter Manager 1.2 erweitert Verwaltung verteilter Infrastrukturen]]></title>
+        <id>http://heise.de/-11549728</id>
+        <updated>2026-12-04T13:33:00+01:00</updated>
+        <published>2026-12-04T13:33:00+01:00</published>
+        <link href="https://www.heise.de/news/Proxmox-Datacenter-Manager-1-2-erweitert-Verwaltung-verteilter-Infrastrukturen-11549728.html?seite=all"/>
+        <author>
+            <name>Michael Plura</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Der Proxmox Datacenter Manager 1.2 erweitert die zentrale Verwaltung verteilter Infrastrukturen um Massenaktionen, Konsolenzugriff und differenzierte Rechte.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Proxmox-Datacenter-Manager-1-2-erweitert-Verwaltung-verteilter-Infrastrukturen-11549728.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/0/4/3/Proxmox-Datacenter-Manager-1-2-Overview-Dashboard-174410bacee0b103.png" class="webfeedsFeaturedVisual" alt="Das Dashboard des Proxmox Datacenter Managers" /></a></p><p>Der Proxmox Datacenter Manager 1.2 erweitert die zentrale Verwaltung verteilter Infrastrukturen um Massenaktionen, Konsolenzugriff und differenzierte Rechte.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Qwen4 öffnet sich: Alibaba veröffentlicht Modell mit offenen Gewichten]]></title>
+        <id>http://heise.de/-11549647</id>
+        <updated>2026-12-04T13:08:00+01:00</updated>
+        <published>2026-12-04T13:08:00+01:00</published>
+        <link href="https://www.heise.de/news/Qwen4-oeffnet-sich-Alibaba-veroeffentlicht-Modell-mit-offenen-Gewichten-11549647.html?seite=all"/>
+        <author>
+            <name>Dr. Christian Winkler</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Das erste Modell der Qwen4-Serie mit offenen Gewichten nutzt Mixture of Experts und ein anpassbares Reasoning, das standardmäßig viele Token verbraucht.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Qwen4-oeffnet-sich-Alibaba-veroeffentlicht-Modell-mit-offenen-Gewichten-11549647.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/0/0/2/shutterstock_2620861083-33dca379035011f1.jpeg" class="webfeedsFeaturedVisual" alt="Ein Smartphone zeigt das Qwen-Logo vor einem Alibaba.com-Bildschirm." /></a></p><p>Das erste Modell der Qwen4-Serie mit offenen Gewichten nutzt Mixture of Experts und ein anpassbares Reasoning, das standardmäßig viele Token verbraucht.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[KI bei Apple: FileMaker mit Coding-Agenten, Online-Laden mit Agenten-Shopping]]></title>
+        <id>http://heise.de/-11547053</id>
+        <updated>2026-12-04T12:54:00+01:00</updated>
+        <published>2026-12-04T12:54:00+01:00</published>
+        <link href="https://www.heise.de/news/KI-bei-Apple-FileMaker-mit-Coding-Agenten-Online-Laden-mit-Agenten-Shopping-11547053.html?seite=all"/>
+        <author>
+            <name>Ben Schwan</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Auch bei Apple ist der Hype um agentische KI ausgebrochen. Erste Umsetzungen gibt es in Filemaker, im E-Commerce-Sektor sucht Apple noch Experten.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/KI-bei-Apple-FileMaker-mit-Coding-Agenten-Online-Laden-mit-Agenten-Shopping-11547053.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/6/8/8/DocZet_a_roboter_surrounded_by_speech_bubbles_022169d6-a311-4a93-b14a-44b5ee161b23-4751dfa30530ccc8.png" class="webfeedsFeaturedVisual" alt="Roboter umrundet von Sprechblasen" /></a></p><p>Auch bei Apple ist der Hype um agentische KI ausgebrochen. Erste Umsetzungen gibt es in Filemaker, im E-Commerce-Sektor sucht Apple noch Experten.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Zimbra: Kritische Lücke bleibt offen, Nginx-Lücken mit Update geschlossen]]></title>
+        <id>http://heise.de/-11549549</id>
+        <updated>2026-12-04T12:28:00+01:00</updated>
+        <published>2026-12-04T12:28:00+01:00</published>
+        <link href="https://www.heise.de/news/Zimbra-Update-stopft-Nginx-Sicherheitslecks-laesst-kritische-Luecke-offen-11549549.html?seite=all"/>
+        <author>
+            <name>Dirk Knop</name>
+        </author>
+        
+        <summary type="html"><![CDATA[In der Zimbra Collaboration Suite klaffen teils kritische Sicherheitslücken. Ein Update schließt zumindest Nginx-Schwachstellen.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Zimbra-Update-stopft-Nginx-Sicherheitslecks-laesst-kritische-Luecke-offen-11549549.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/9/5/3/shutterstock_1458873818-67aee12ac5f12202.jpeg" class="webfeedsFeaturedVisual" alt="Hände tippen auf einer Laptop-Tastatur, überlagert mit Symbolen für Personen und E-Mail." /></a></p><p>In der Zimbra Collaboration Suite klaffen teils kritische Sicherheitslücken. Ein Update schließt zumindest Nginx-Schwachstellen.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Apple Music: Neue Replay-Funktion – inklusive All-Time-Ansicht]]></title>
+        <id>http://heise.de/-11544538</id>
+        <updated>2026-12-04T12:25:00+01:00</updated>
+        <published>2026-12-04T12:25:00+01:00</published>
+        <link href="https://www.heise.de/news/Apple-Music-Neue-Replay-Funktion-inklusive-All-Time-Ansicht-11544538.html?seite=all"/>
+        <author>
+            <name>Ben Schwan</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Passend zum Jahresausklang hat Apples Streamingdienst die diesjährigen persönlichen Hitlisten publiziert. 2026 gibt es ein neues Feature.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Apple-Music-Neue-Replay-Funktion-inklusive-All-Time-Ansicht-11544538.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/1/4/2/9/aufmacher-1796310989271-bab93fd8cc82d8a1.png" class="webfeedsFeaturedVisual" alt="Apple-Music-Replay für das Jahr 2026" /></a></p><p>Passend zum Jahresausklang hat Apples Streamingdienst die diesjährigen persönlichen Hitlisten publiziert. 2026 gibt es ein neues Feature.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Der NASA gestohlen: Mann wollte Rad eines Mondrovers auf Facebook verkaufen]]></title>
+        <id>http://heise.de/-11549553</id>
+        <updated>2026-12-04T12:21:00+01:00</updated>
+        <published>2026-12-04T12:21:00+01:00</published>
+        <link href="https://www.heise.de/news/Der-NASA-gestohlen-Mann-wollte-Rad-eines-Mondrovers-auf-Facebook-verkaufen-11549553.html?seite=all"/>
+        <author>
+            <name>Martin Holland</name>
+        </author>
+        
+        <summary type="html"><![CDATA[In Texas hat sich ein Mann schuldig bekannt, der NASA das Rad eines Mondrovers gestohlen zu haben. Das Rad hat er auf Facebook Marketplace angeboten.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Der-NASA-gestohlen-Mann-wollte-Rad-eines-Mondrovers-auf-Facebook-verkaufen-11549553.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/9/5/5/Unbenannt-c920e2910dec8ae7.jpeg" class="webfeedsFeaturedVisual" alt="Ein Roboter auf einer Oberfläche und ein einzelnes großes Rad daneben." /></a></p><p>In Texas hat sich ein Mann schuldig bekannt, der NASA das Rad eines Mondrovers gestohlen zu haben. Das Rad hat er auf Facebook Marketplace angeboten.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[SSDs: Chinas YMTC arbeitet am stärksten gegen den Speichermangel]]></title>
+        <id>http://heise.de/-11549565</id>
+        <updated>2026-12-04T12:10:00+01:00</updated>
+        <published>2026-12-04T12:10:00+01:00</published>
+        <link href="https://www.heise.de/news/Speicher-fuer-SSDs-Flash-Hersteller-setzen-erstmals-100-Milliarden-US-Dollar-um-11549565.html?seite=all"/>
+        <author>
+            <name>Mark Mantel</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Gut für Samsung, SK Hynix & Co., schlecht für Endkunden: Preiserhöhungen sorgen für Rekordumsätze mit NAND-Flash-Speicher.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Speicher-fuer-SSDs-Flash-Hersteller-setzen-erstmals-100-Milliarden-US-Dollar-um-11549565.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/9/6/1/shutterstock_1965137614-7e232482cc75d2b4.jpeg" class="webfeedsFeaturedVisual" alt="Nahaufnahme einer SSD auf dunklem Untergrund mit Spiegelung." /></a></p><p>Gut für Samsung, SK Hynix & Co., schlecht für Endkunden: Preiserhöhungen sorgen für Rekordumsätze mit NAND-Flash-Speicher.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Ransomware: Großbritannien plant Lösegeldverbot und neue Meldepflichten]]></title>
+        <id>http://heise.de/-11549483</id>
+        <updated>2026-12-04T12:08:00+01:00</updated>
+        <published>2026-12-04T12:08:00+01:00</published>
+        <link href="https://www.heise.de/news/Ransomware-Grossbritannien-plant-Loesegeldverbot-und-neue-Meldepflichten-11549483.html?seite=all"/>
+        <author>
+            <name>Alexander Preczek</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Großbritannien will Schulen, Krankenhäusern und Betreibern kritischer Infrastruktur Lösegeldzahlungen verbieten. Zudem sind neue Meldepflichten geplant.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Ransomware-Grossbritannien-plant-Loesegeldverbot-und-neue-Meldepflichten-11549483.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/9/2/0/shutterstock_2602293623-21846d4f46c972bc.jpeg" class="webfeedsFeaturedVisual" alt="Eine Hand tippt auf eine berührungsempfindliche Oberfläche mit einem Warnsymbol." /></a></p><p>Großbritannien will Schulen, Krankenhäusern und Betreibern kritischer Infrastruktur Lösegeldzahlungen verbieten. Zudem sind neue Meldepflichten geplant.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Rekordquartal: 65,4 Prozent des eingespeisten Stroms aus erneuerbaren Quellen]]></title>
+        <id>http://heise.de/-11549411</id>
+        <updated>2026-12-04T12:07:00+01:00</updated>
+        <published>2026-12-04T12:07:00+01:00</published>
+        <link href="https://www.heise.de/news/Rekordquartal-65-4-Prozent-des-eingespeisten-Stroms-aus-erneuerbaren-Quellen-11549411.html?seite=all"/>
+        <author>
+            <name>Florian Pillau</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Wind- und Solaranlagen haben im Sommer 2026 so viel Strom eingespeist wie nie in einem dritten Quartal. Aber auch Kohlekraftwerke lieferten mehr Strom.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Rekordquartal-65-4-Prozent-des-eingespeisten-Stroms-aus-erneuerbaren-Quellen-11549411.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/8/8/4/strom2-736b30d6494eebbc.jpeg" class="webfeedsFeaturedVisual" alt="Stromleitungsmasten" /></a></p><p>Wind- und Solaranlagen haben im Sommer 2026 so viel Strom eingespeist wie nie in einem dritten Quartal. Aber auch Kohlekraftwerke lieferten mehr Strom.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[heise-Angebot: Nur im Dezember: Das heise security Webinar-Bundle zu „KI & Security“]]></title>
+        <id>http://heise.de/-11547834</id>
+        <updated>2026-12-04T12:00:00+01:00</updated>
+        <published>2026-12-04T12:00:00+01:00</published>
+        <link href="https://www.heise.de/news/Nur-im-Dezember-Das-heise-security-Webinar-Bundle-zu-KI-Security-11547834.html?seite=all"/>
+        <author>
+            <name>Jürgen Schmidt</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Zwei werbefreie heise security Webinare zeigen, wie KI-Angriffe ablaufen und wie IT-Verteidiger KI effektiv nutzen können. Jetzt zum reduzierten Jahresendpreis.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Nur-im-Dezember-Das-heise-security-Webinar-Bundle-zu-KI-Security-11547834.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/0/8/6/KI-Bundle_ticker_1920x1080-8b2d5f7119bfb3e3.png" class="webfeedsFeaturedVisual" alt="" /></a></p><p>Zwei werbefreie heise security Webinare zeigen, wie KI-Angriffe ablaufen und wie IT-Verteidiger KI effektiv nutzen können. Jetzt zum reduzierten Jahresendpreis.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[ Googlebook: Google verteilt großes Dezemberupdate mit neuen Funktionen]]></title>
+        <id>http://heise.de/-11549533</id>
+        <updated>2026-12-04T11:56:00+01:00</updated>
+        <published>2026-12-04T11:56:00+01:00</published>
+        <link href="https://www.heise.de/news/Googlebook-Google-verteilt-grosses-Dezemberupdate-mit-neuen-Funktionen-11549533.html?seite=all"/>
+        <author>
+            <name>Andreas Floemer</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Das Dezemberupdate für Googlebook OS bringt bessere virtuelle Desktops, SMB-Freigaben in der Dateien-App und frei belegbare Tasten.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Googlebook-Google-verteilt-grosses-Dezemberupdate-mit-neuen-Funktionen-11549533.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/9/4/5/googlebook-os-e3171a1d4b375b82-67e5fbdba0c99f25.jpeg" class="webfeedsFeaturedVisual" alt="Ein Googlebook Laptop mit geöffneter Software, ein Smartphone und Ohrhörer auf einem Holztisch" /></a></p><p>Das Dezemberupdate für Googlebook OS bringt bessere virtuelle Desktops, SMB-Freigaben in der Dateien-App und frei belegbare Tasten.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[iPhone 18 vs. 18e: Nutzerverwirrung im kommenden Frühjahr?]]></title>
+        <id>http://heise.de/-11546933</id>
+        <updated>2026-12-04T11:55:00+01:00</updated>
+        <published>2026-12-04T11:55:00+01:00</published>
+        <link href="https://www.heise.de/news/iPhone-18-vs-18e-Nutzerverwirrung-im-kommenden-Fruehjahr-11546933.html?seite=all"/>
+        <author>
+            <name>Ben Schwan</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Im Februar oder März stehen die nächsten iPhone-Modelle an. Bei zwei Geräten streitet die Gerüchteküche darüber, welchen Ansatz Apple wählen wird.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/iPhone-18-vs-18e-Nutzerverwirrung-im-kommenden-Fruehjahr-11546933.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/6/2/8/shutterstock_2307208793-6c87ff784c7b3e23.jpeg" class="webfeedsFeaturedVisual" alt="Mensch mit iPhone-Verpackung" /></a></p><p>Im Februar oder März stehen die nächsten iPhone-Modelle an. Bei zwei Geräten streitet die Gerüchteküche darüber, welchen Ansatz Apple wählen wird.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Selbstreparatur: Apple liefert Ersatzteile für das iPhone Duo]]></title>
+        <id>http://heise.de/-11539867</id>
+        <updated>2026-12-04T11:48:00+01:00</updated>
+        <published>2026-12-04T11:48:00+01:00</published>
+        <link href="https://www.heise.de/news/Selbstreparatur-Apple-liefert-Ersatzteile-fuer-das-iPhone-Duo-11539867.html?seite=all"/>
+        <author>
+            <name>Ben Schwan</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Bastler und Selbstreparateure können nun Teile für Apples erstes Foldable bestellen. Auch ein Reparaturhandbuch liegt nun vor.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Selbstreparatur-Apple-liefert-Ersatzteile-fuer-das-iPhone-Duo-11539867.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/9/0/5/4/aufmacher-1795973974910-7414a3434c6caf69.png" class="webfeedsFeaturedVisual" alt="Reparatur am iPhone Duo" /></a></p><p>Bastler und Selbstreparateure können nun Teile für Apples erstes Foldable bestellen. Auch ein Reparaturhandbuch liegt nun vor.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[OpenAI wächst offenbar deutlich langsamer als erwartet]]></title>
+        <id>http://heise.de/-11549441</id>
+        <updated>2026-12-04T11:09:00+01:00</updated>
+        <published>2026-12-04T11:09:00+01:00</published>
+        <link href="https://www.heise.de/news/OpenAI-waechst-offenbar-deutlich-langsamer-als-erwartet-11549441.html?seite=all"/>
+        <author>
+            <name>Tomislav  Bezmalinović</name>
+        </author>
+        
+        <summary type="html"><![CDATA[OpenAIs Umsatzwachstum hat sich einem Bericht zufolge deutlich verlangsamt. Zuvor gab es bereits Gerüchte über Schwierigkeiten bei der Kapitalbeschaffung.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/OpenAI-waechst-offenbar-deutlich-langsamer-als-erwartet-11549441.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/8/9/9/shutterstock_2690436651-53e74064bb628d2d.jpeg" class="webfeedsFeaturedVisual" alt="Sam Altman vor Leinwand mit OpenAI-Schriftzug." /></a></p><p>OpenAIs Umsatzwachstum hat sich einem Bericht zufolge deutlich verlangsamt. Zuvor gab es bereits Gerüchte über Schwierigkeiten bei der Kapitalbeschaffung.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Humanoider Roboter Digit soll Flugzeugwartungen bei U.S. Air Force durchführen]]></title>
+        <id>http://heise.de/-11549328</id>
+        <updated>2026-12-04T10:46:00+01:00</updated>
+        <published>2026-12-04T10:46:00+01:00</published>
+        <link href="https://www.heise.de/news/Humanoider-Roboter-Digit-soll-Flugzeugwartungen-bei-U-S-Air-Force-durchfuehren-11549328.html?seite=all"/>
+        <author>
+            <name>Oliver Bünte</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Der humanoide Roboter Digit von Agility Robotics soll Inspektionen an Flugzeugen der U.S. Air Force im Verbund mit Drohnen und Roboterhunden durchführen.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Humanoider-Roboter-Digit-soll-Flugzeugwartungen-bei-U-S-Air-Force-durchfuehren-11549328.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/8/4/1/digit-working-a5faebec4f18becf.jpeg" class="webfeedsFeaturedVisual" alt="Roboter Digit arbeitet." /></a></p><p>Der humanoide Roboter Digit von Agility Robotics soll Inspektionen an Flugzeugen der U.S. Air Force im Verbund mit Drohnen und Roboterhunden durchführen.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Angriffe auf Acronis Backup für cPanel/WHM und Plesk]]></title>
+        <id>http://heise.de/-11549272</id>
+        <updated>2026-12-04T10:41:00+01:00</updated>
+        <published>2026-12-04T10:41:00+01:00</published>
+        <link href="https://www.heise.de/news/Angriffe-auf-Acronis-Backup-fuer-cPanel-WHM-und-Plesk-11549272.html?seite=all"/>
+        <author>
+            <name>Dirk Knop</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Acronis und die CISA warnen vor beobachteten Angriffen auf eine Sicherheitslücke in Acronis Backup für cPanel & WHM und Plesk.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Angriffe-auf-Acronis-Backup-fuer-cPanel-WHM-und-Plesk-11549272.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/8/1/3/shutterstock_1843250155-31ff37c678cdcc2c.jpeg" class="webfeedsFeaturedVisual" alt="Ein rot leuchtendes Trojanisches Pferd auf einer Leiterplatine mit digitalen Mustern." /></a></p><p>Acronis und die CISA warnen vor beobachteten Angriffen auf eine Sicherheitslücke in Acronis Backup für cPanel & WHM und Plesk.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[iOS: Malware für mehrere Monate im App Store]]></title>
+        <id>http://heise.de/-11545987</id>
+        <updated>2026-12-04T10:38:00+01:00</updated>
+        <published>2026-12-04T10:38:00+01:00</published>
+        <link href="https://www.heise.de/news/iOS-Malware-fuer-mehrere-Monate-im-App-Store-11545987.html?seite=all"/>
+        <author>
+            <name>Ben Schwan</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Ein Hersteller professioneller Spyware konnte eine iOS-Anwendung bei Apple unterbringen, die versteckte Schnüffelfunktionen enthielt. Es gab 5000 Downloads.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/iOS-Malware-fuer-mehrere-Monate-im-App-Store-11545987.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/1/5/4/sstk-2512239031-berlin-31-august-2024-apple-iphone-15-pro-smartp_ausschnitt-8aa7cb8fb9a48580.jpeg" class="webfeedsFeaturedVisual" alt="Malware auf einem iPhone (Symbolbild)" /></a></p><p>Ein Hersteller professioneller Spyware konnte eine iOS-Anwendung bei Apple unterbringen, die versteckte Schnüffelfunktionen enthielt. Es gab 5000 Downloads.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Einschlafen und am Ziel aufwachen: Musks nächstes Autonomie-Versprechen]]></title>
+        <id>http://heise.de/-11549114</id>
+        <updated>2026-12-04T10:34:00+01:00</updated>
+        <published>2026-12-04T10:34:00+01:00</published>
+        <link href="https://www.heise.de/news/Tesla-Hauptversammlung-Musk-kuendigt-unbeaufsichtigtes-FSD-weltweit-fuer-2027-an-11549114.html?seite=all"/>
+        <author>
+            <name>Florian Pillau</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Tesla-Chef Elon Musk erwartet, dass unbeaufsichtigtes FSD im kommenden Jahr weltweit funktioniert. Die Behörden sehen das System bislang als Fahrerassistenz.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Tesla-Hauptversammlung-Musk-kuendigt-unbeaufsichtigtes-FSD-weltweit-fuer-2027-an-11549114.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/7/3/3/Tesla_FSD_Christoph_M_Schwarzer-3f812a0211d9287f.jpeg" class="webfeedsFeaturedVisual" alt="Hände an Lenkrad in Tesla mit Display" /></a></p><p>Tesla-Chef Elon Musk erwartet, dass unbeaufsichtigtes FSD im kommenden Jahr weltweit funktioniert. Die Behörden sehen das System bislang als Fahrerassistenz.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Russisches Atominstitut: Tote nach „außerplanmäßiger Lage“]]></title>
+        <id>http://heise.de/-11549373</id>
+        <updated>2026-12-04T10:28:00+01:00</updated>
+        <published>2026-12-04T10:28:00+01:00</published>
+        <link href="https://www.heise.de/news/Fuenf-Tote-bei-Zwischenfall-in-russischem-Atomforschungszentrum-Sarow-11549373.html?seite=all"/>
+        <author>
+            <name>dpa</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Im Atomforschungszentrum Sarow sind laut Zivilschutz fünf Mitarbeiter gestorben. Der Brand brach in einem Bereich ohne Nuklearmaterial aus.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Fuenf-Tote-bei-Zwischenfall-in-russischem-Atomforschungszentrum-Sarow-11549373.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/8/6/4/shutterstock_1352569832-c22c09abc29d3625.jpeg" class="webfeedsFeaturedVisual" alt="Weht im Wind: Die Flagge der Russischen Föderation." /></a></p><p>Im Atomforschungszentrum Sarow sind laut Zivilschutz fünf Mitarbeiter gestorben. Der Brand brach in einem Bereich ohne Nuklearmaterial aus.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Nach 60-jähriger Praxis: Russland meldet Militärsatelliten nicht mehr an UN]]></title>
+        <id>http://heise.de/-11549122</id>
+        <updated>2026-12-04T10:24:00+01:00</updated>
+        <published>2026-12-04T10:24:00+01:00</published>
+        <link href="https://www.heise.de/news/Nach-60-jaehriger-Praxis-Russland-meldet-Militaersatelliten-nicht-mehr-an-UN-11549122.html?seite=all"/>
+        <author>
+            <name>Martin Holland</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Russland hat aufgehört, den Vereinten Nationen gestartete Militärsatelliten zu melden. Dazu ist es nicht einmal im Kalten Krieg gekommen, warnt ein Experte.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Nach-60-jaehriger-Praxis-Russland-meldet-Militaersatelliten-nicht-mehr-an-UN-11549122.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/7/3/7/shutterstock_2594574801-1f79e7c71b4089ae.jpeg" class="webfeedsFeaturedVisual" alt="Langzeitbelichtung mit geschwungenen Lichtspuren und einem leuchtenden Horizont" /></a></p><p>Russland hat aufgehört, den Vereinten Nationen gestartete Militärsatelliten zu melden. Dazu ist es nicht einmal im Kalten Krieg gekommen, warnt ein Experte.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Für Custom ROMs: Android 17 QPR2 im AOSP veröffentlicht ]]></title>
+        <id>http://heise.de/-11549216</id>
+        <updated>2026-12-04T10:12:00+01:00</updated>
+        <published>2026-12-04T10:12:00+01:00</published>
+        <link href="https://www.heise.de/news/Fuer-Custom-ROMs-Android-17-QPR2-im-AOSP-veroeffentlicht-11549216.html?seite=all"/>
+        <author>
+            <name>Andreas Floemer</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Google hat Android 17 QPR2 im AOSP veröffentlicht. Custom-ROM-Entwickler GrapheneOS steht kurz vor der Veröffentlichung des Updates für das Pixel 11.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Fuer-Custom-ROMs-Android-17-QPR2-im-AOSP-veroeffentlicht-11549216.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/7/8/5/shutterstock_2751982827-9ead5c8c5add59f7.jpeg" class="webfeedsFeaturedVisual" alt="Eine große Android-Roboter-Figur auf einem Podest umringt von Personen" /></a></p><p>Google hat Android 17 QPR2 im AOSP veröffentlicht. Custom-ROM-Entwickler GrapheneOS steht kurz vor der Veröffentlichung des Updates für das Pixel 11.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[heise-Angebot: Jetzt in der Make 7/26: ESP32 als Universal-Transceiver]]></title>
+        <id>http://heise.de/-11547957</id>
+        <updated>2026-12-04T10:00:00+01:00</updated>
+        <published>2026-12-04T10:00:00+01:00</published>
+        <link href="https://www.heise.de/news/Jetzt-in-der-Make-7-26-ESP32-als-Universal-Transceiver-11547957.html?seite=all"/>
+        <author>
+            <name>Ákos Fodor</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Der ESP32 kann mehr als WLAN und Bluetooth. Mit einem neu entdeckten Hack lässt sich der Funkteil des Mikrocontrollers auch für Software Defined Radio nutzen.
+]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Jetzt-in-der-Make-7-26-ESP32-als-Universal-Transceiver-11547957.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/1/4/8/heftmeldung_1_7_26-ea5939b558e98e5f.jpeg" class="webfeedsFeaturedVisual" alt="" /></a></p><p>Der ESP32 kann mehr als WLAN und Bluetooth. Mit einem neu entdeckten Hack lässt sich der Funkteil des Mikrocontrollers auch für Software Defined Radio nutzen.
+</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Nvidia: Ransomware-Gang will Geschäftsgeheimnisse abgezogen haben]]></title>
+        <id>http://heise.de/-11548968</id>
+        <updated>2026-12-04T09:53:00+01:00</updated>
+        <published>2026-12-04T09:53:00+01:00</published>
+        <link href="https://www.heise.de/news/Ransomware-Bande-behauptet-Datenklau-bei-Nvidia-11548968.html?seite=all"/>
+        <author>
+            <name>Dirk Knop</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Die Cybergang INC Ransom behauptet auf ihrer Leaksite im Darknet, große Mengen an vertraulichen Daten bei Nvidia kopiert zu haben.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Ransomware-Bande-behauptet-Datenklau-bei-Nvidia-11548968.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/6/5/6/2026-12-04-Nvidia-Sicherheit-Problem-Aufmacher-38ba36ac37bee894.png" class="webfeedsFeaturedVisual" alt="Das Nvidia-Logo vor einem Hintergrund aus grünem Programmcode." /></a></p><p>Die Cybergang INC Ransom behauptet auf ihrer Leaksite im Darknet, große Mengen an vertraulichen Daten bei Nvidia kopiert zu haben.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Roboterhund von Pudu Robotics unterstützt Forscher bei Gletscher-Expedition]]></title>
+        <id>http://heise.de/-11548914</id>
+        <updated>2026-12-04T09:11:00+01:00</updated>
+        <published>2026-12-04T09:11:00+01:00</published>
+        <link href="https://www.heise.de/news/Roboterhund-von-Pudu-Robotics-unterstuetzt-Forscher-bei-Gletscher-Expedition-11548914.html?seite=all"/>
+        <author>
+            <name>Oliver Bünte</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Der vierbeinige Roboterhund Pudu D5 unterstützte Forscher bei einer Gletscher-Expedition, transportierte Ausrüstung und filmte in Eishöhlen.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Roboterhund-von-Pudu-Robotics-unterstuetzt-Forscher-bei-Gletscher-Expedition-11548914.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/6/2/9/Pudu_D5-c06ecd903f39c6a0.jpeg" class="webfeedsFeaturedVisual" alt="Pudu D5-Roboterhund auf eisigem Untergrund." /></a></p><p>Der vierbeinige Roboterhund Pudu D5 unterstützte Forscher bei einer Gletscher-Expedition, transportierte Ausrüstung und filmte in Eishöhlen.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[unkernel: Linux-Kernel als WebAssembly bootet im Browser in unter einer Sekunde]]></title>
+        <id>http://heise.de/-11548239</id>
+        <updated>2026-12-04T09:00:00+01:00</updated>
+        <published>2026-12-04T09:00:00+01:00</published>
+        <link href="https://www.heise.de/news/unkernel-Linux-Kernel-als-WebAssembly-bootet-im-Browser-in-unter-einer-Sekunde-11548239.html?seite=all"/>
+        <author>
+            <name>Kornelius Kindermann</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Ein Link genügt für ein komplettes Linux samt Paketmanager im Browser-Tab. In Chromium-Browsern darf es auch auf USB und Bluetooth zugreifen.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/unkernel-Linux-Kernel-als-WebAssembly-bootet-im-Browser-in-unter-einer-Sekunde-11548239.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/2/9/0/Zakharchuk_Shutterstock.com-53c36a709d124d50.png" class="webfeedsFeaturedVisual" alt="zwei Laptop-Monitore nebeneinander, auf denen Codezeilen zu sehen sind." /></a></p><p>Ein Link genügt für ein komplettes Linux samt Paketmanager im Browser-Tab. In Chromium-Browsern darf es auch auf USB und Bluetooth zugreifen.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[software-architektur.tv: REST – Integration wie im Web]]></title>
+        <id>http://heise.de/-11547382</id>
+        <updated>2026-12-04T08:30:00+01:00</updated>
+        <published>2026-12-04T08:30:00+01:00</published>
+        <link href="https://www.heise.de/news/software-architektur-tv-REST-Integration-wie-im-Web-11547382.html?seite=all"/>
+        <author>
+            <name>Manuel Masiero</name>
+        </author>
+        
+        <summary type="html"><![CDATA[REST ist mehr als HTTP. Die Episode erklärt, welche Prinzipien hinter dem Web stehen und warum sie für verteilte Systeme wichtig bleiben.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/software-architektur-tv-REST-Integration-wie-im-Web-11547382.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/8/5/5/REST-6ad98a4e78367683.png" class="webfeedsFeaturedVisual" alt="Logo von software-architektur.tv" /></a></p><p>REST ist mehr als HTTP. Die Episode erklärt, welche Prinzipien hinter dem Web stehen und warum sie für verteilte Systeme wichtig bleiben.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[heise-Angebot: iX-Workshop: Effizienter programmieren mit Claude Code]]></title>
+        <id>http://heise.de/-11533414</id>
+        <updated>2026-12-04T08:00:00+01:00</updated>
+        <published>2026-12-04T08:00:00+01:00</published>
+        <link href="https://www.heise.de/news/iX-Workshop-Claude-Code-in-der-Praxis-effizienter-entwickeln-mit-KI-Agenten-11533414.html?seite=all"/>
+        <author>
+            <name>Ilona Krause</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Erfahren Sie, wie Sie Ihre Entwicklungsaufgaben mit Claude Code autonom bearbeiten lassen und Ihre Workflows mit KI-Agenten spürbar beschleunigen können.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/iX-Workshop-Claude-Code-in-der-Praxis-effizienter-entwickeln-mit-KI-Agenten-11533414.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/5/7/9/1/Hands-on-Claude-Code_ticker_1920x1080-61c759c53ec186c9.png" class="webfeedsFeaturedVisual" alt="Stilisierte Oberfläche einer Leiterplatte mit blau leuchtenden Rechtecken, darüber orange leuchtende, eine stilisierte 3D-Variante des Logos von Anthropic Claude" /></a></p><p>Erfahren Sie, wie Sie Ihre Entwicklungsaufgaben mit Claude Code autonom bearbeiten lassen und Ihre Workflows mit KI-Agenten spürbar beschleunigen können.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Tesla und SpaceX: Bislang keine Einigung auf eine Fusion]]></title>
+        <id>http://heise.de/-11548794</id>
+        <updated>2026-12-04T07:49:00+01:00</updated>
+        <published>2026-12-04T07:49:00+01:00</published>
+        <link href="https://www.heise.de/news/Tesla-und-SpaceX-Bislang-keine-Einigung-auf-eine-Fusion-11548794.html?seite=all"/>
+        <author>
+            <name>Martin Holland</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Bei der Aktionärsversammlung von Tesla hieß es jetzt einmal mehr, dass über eine Fusion mit SpaceX verhandelt wird. Dass sie kommt, sei aber nicht garantiert.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Tesla-und-SpaceX-Bislang-keine-Einigung-auf-eine-Fusion-11548794.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/5/6/9/shutterstock_2718291675-6f59e51414a32984.jpeg" class="webfeedsFeaturedVisual" alt="Mehrere silberne Pick-ups parken vor einem Gebäude mit einem Wandgemälde und Baukränen" /></a></p><p>Bei der Aktionärsversammlung von Tesla hieß es jetzt einmal mehr, dass über eine Fusion mit SpaceX verhandelt wird. Dass sie kommt, sei aber nicht garantiert.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[„Halo“: Activision kauft Methodical Games für das nächste Spiel der Reihe]]></title>
+        <id>http://heise.de/-11548804</id>
+        <updated>2026-12-04T07:05:00+01:00</updated>
+        <published>2026-12-04T07:05:00+01:00</published>
+        <link href="https://www.heise.de/news/Halo-Activision-kauft-Methodical-Games-fuer-das-naechste-Spiel-der-Reihe-11548804.html?seite=all"/>
+        <author>
+            <name>Daniel Herbig</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Das nächste „Halo“ entwickelt Methodical Games aus North Carolina. Activision hat das Studio übernommen, von Halo Studios bleibt nur ein Rumpfteam.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Halo-Activision-kauft-Methodical-Games-fuer-das-naechste-Spiel-der-Reihe-11548804.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/5/7/4/Methodical-TOUT-040459452a6e6c9e.jpeg" class="webfeedsFeaturedVisual" alt="Ein Logo mit drei stilisierten Säulen und dem Schriftzug methodical vor einem Helmvisier" /></a></p><p>Das nächste „Halo“ entwickelt Methodical Games aus North Carolina. Activision hat das Studio übernommen, von Halo Studios bleibt nur ein Rumpfteam.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[heise+ | E-Motorrad Zero XE im Test: Elektroantrieb rettet Enduros]]></title>
+        <id>http://heise.de/-11530902</id>
+        <updated>2026-12-04T07:00:00+01:00</updated>
+        <published>2026-12-04T07:00:00+01:00</published>
+        <link href="https://www.heise.de/tests/E-Motorrad-Zero-XE-im-Test-Elektroantrieb-rettet-Enduros-11530902.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"/>
+        <author>
+            <name>Clemens Gleich</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Zero bietet mit der XE eine vollwertige elektrische Enduro zum fairen Preis. Sie könnte sogar für Endurosportveranstaltungen taugen.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/tests/E-Motorrad-Zero-XE-im-Test-Elektroantrieb-rettet-Enduros-11530902.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/4/5/2/4/PXL_20261020_143550227-496a60af35760d71.jpeg" class="webfeedsFeaturedVisual" alt="" /></a></p><p>Zero bietet mit der XE eine vollwertige elektrische Enduro zum fairen Preis. Sie könnte sogar für Endurosportveranstaltungen taugen.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Bankenverband warnt: KI macht Betrüger schneller]]></title>
+        <id>http://heise.de/-11548782</id>
+        <updated>2026-12-04T06:54:00+01:00</updated>
+        <published>2026-12-04T06:54:00+01:00</published>
+        <link href="https://www.heise.de/news/Bankenverband-warnt-KI-macht-Betrueger-schneller-11548782.html?seite=all"/>
+        <author>
+            <name>dpa</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Laut einer Umfrage des Bundesverbands deutscher Banken war mehr als ein Drittel der Deutschen schon mit Online-Betrug konfrontiert. KI beschleunige Angriffe.  ]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Bankenverband-warnt-KI-macht-Betrueger-schneller-11548782.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/5/6/3/shutterstock_1667438362-a3332fc1c8e5d4a9.jpeg" class="webfeedsFeaturedVisual" alt="Gestresste junge Frau vor dem Laptop mit Zettelwirtschaft." /></a></p><p>Laut einer Umfrage des Bundesverbands deutscher Banken war mehr als ein Drittel der Deutschen schon mit Online-Betrug konfrontiert. KI beschleunige Angriffe.  </p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[KI-Forschung an Kryptografie: NSA hat OpenAI und Anthropic um Pause gebeten]]></title>
+        <id>http://heise.de/-11548772</id>
+        <updated>2026-12-04T06:52:00+01:00</updated>
+        <published>2026-12-04T06:52:00+01:00</published>
+        <link href="https://www.heise.de/news/KI-Forschung-an-Kryptografie-NSA-hat-OpenAI-und-Anthropic-um-Pause-gebeten-11548772.html?seite=all"/>
+        <author>
+            <name>Martin Holland</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Auch aus Großbritannien heißt es jetzt, dass KI-Labore eine für Verschlüsselung relevante Entdeckung gemacht hätten. Die NSA habe um eine Pause gebeten.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/KI-Forschung-an-Kryptografie-NSA-hat-OpenAI-und-Anthropic-um-Pause-gebeten-11548772.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/5/5/8/shutterstock_2267597197-aad280d2a0d7f93d.jpeg" class="webfeedsFeaturedVisual" alt="Ein digitaler Schlüssel aus leuchtenden Leiterbahnen vor blauem Hintergrund" /></a></p><p>Auch aus Großbritannien heißt es jetzt, dass KI-Labore eine für Verschlüsselung relevante Entdeckung gemacht hätten. Die NSA habe um eine Pause gebeten.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Freitag: Wero bald in mehr Online-Shops, Nvidia-Chef gesteht Fehler im US-Senat]]></title>
+        <id>http://heise.de/-11548760</id>
+        <updated>2026-12-04T06:15:00+01:00</updated>
+        <published>2026-12-04T06:15:00+01:00</published>
+        <link href="https://www.heise.de/news/Freitag-Wero-bald-in-mehr-Online-Shops-Nvidia-Chef-gesteht-Fehler-im-US-Senat-11548760.html?seite=all"/>
+        <author>
+            <name>Frank Schräer</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Verbreitung von Wero wächst + Senatoren-Kritik an Jensen Huang + Geldwäscher mit braver Buchhaltung + AOK mit Zwang zur Handy-App + FritzOS-Lückenfunde dank KI]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Freitag-Wero-bald-in-mehr-Online-Shops-Nvidia-Chef-gesteht-Fehler-im-US-Senat-11548760.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/5/5/2/friday-97be637b52399927.jpeg" class="webfeedsFeaturedVisual" alt="Frau hält Handy an Zahlungsgerät; Freitag: Wero-Verbreitung, Huang-Anhörung, Geldwäscher-Buchhaltung, AOK-App-Zwang &amp; FritzOS-Schwachstellensuche" /></a></p><p>Verbreitung von Wero wächst + Senatoren-Kritik an Jensen Huang + Geldwäscher mit braver Buchhaltung + AOK mit Zwang zur Handy-App + FritzOS-Lückenfunde dank KI</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Vorsicht, Kunde: Wenn die Glasfaser nicht im Haus ankommt]]></title>
+        <id>http://heise.de/-11548624</id>
+        <updated>2026-12-04T06:09:00+01:00</updated>
+        <published>2026-12-04T06:09:00+01:00</published>
+        <link href="https://www.heise.de/news/Vorsicht-Kunde-Wenn-die-Glasfaser-nicht-im-Haus-ankommt-11548624.html?seite=all"/>
+        <author>
+            <name>Ulrike Kuhlmann</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Leerrohr im Keller, aber keine Faser? Wir erklären, wie Sie das erkennen, welche Rechte Sie haben und wie Sie den Anbieter zum Handeln bewegen.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Vorsicht-Kunde-Wenn-die-Glasfaser-nicht-im-Haus-ankommt-11548624.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/4/8/4/Glasfaserkabel-2cb7a8716de095fa.jpeg" class="webfeedsFeaturedVisual" alt="" /></a></p><p>Leerrohr im Keller, aber keine Faser? Wir erklären, wie Sie das erkennen, welche Rechte Sie haben und wie Sie den Anbieter zum Handeln bewegen.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[heise+ | Geh und sieh im 4K-Heimkinotest: Apocalypse 1943 in Belarus]]></title>
+        <id>http://heise.de/-11536840</id>
+        <updated>2026-12-04T06:02:00+01:00</updated>
+        <published>2026-12-04T06:02:00+01:00</published>
+        <link href="https://www.heise.de/tests/Geh-und-sieh-im-4K-Heimkinotest-Apocalypse-1943-in-Belarus-11536840.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"/>
+        <author>
+            <name>Timo Wolters</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Elem Klimows sowjetischer Antikriegsfilm zeigt aus der Sicht eines 14-Jährigen die Massaker deutscher Besatzer in seinem Dorf. Wie gut ist die 4K-Restauration?]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/tests/Geh-und-sieh-im-4K-Heimkinotest-Apocalypse-1943-in-Belarus-11536840.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/7/5/2/7/geh_und_sieh_1-7ed60d0804ed7289.jpeg" class="webfeedsFeaturedVisual" alt="" /></a></p><p>Elem Klimows sowjetischer Antikriegsfilm zeigt aus der Sicht eines 14-Jährigen die Massaker deutscher Besatzer in seinem Dorf. Wie gut ist die 4K-Restauration?</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Nvidias Jensen Huang räumt bei Anhörung möglichen Chip-Schmuggel nach China ein]]></title>
+        <id>http://heise.de/-11548744</id>
+        <updated>2026-12-04T05:01:00+01:00</updated>
+        <published>2026-12-04T05:01:00+01:00</published>
+        <link href="https://www.heise.de/news/Nvidias-Jensen-Huang-raeumt-bei-Anhoerung-moeglichen-Chip-Schmuggel-nach-China-ein-11548744.html?seite=all"/>
+        <author>
+            <name>Frank Schräer</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Im US-Senat musste der Nvidia-CEO seine Fehler erstmals öffentlich zugeben. Senatoren beider Parteien kritisieren Huang scharf und sprechen von Landesverrat.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Nvidias-Jensen-Huang-raeumt-bei-Anhoerung-moeglichen-Chip-Schmuggel-nach-China-ein-11548744.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/5/4/4/Nvidia_Jensen_Huang_US-Senat-8e84765771d0da02.jpeg" class="webfeedsFeaturedVisual" alt="Jensen Huang am Schreibtisch bei Anhörung vor US-Senat" /></a></p><p>Im US-Senat musste der Nvidia-CEO seine Fehler erstmals öffentlich zugeben. Senatoren beider Parteien kritisieren Huang scharf und sprechen von Landesverrat.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Zahlungsdienstleister Adyen bindet Wero ein]]></title>
+        <id>http://heise.de/-11548710</id>
+        <updated>2026-12-03T23:33:00+01:00</updated>
+        <published>2026-12-03T23:33:00+01:00</published>
+        <link href="https://www.heise.de/news/Bezahldienst-Wero-haelt-Einzug-bei-Adyen-11548710.html?seite=all"/>
+        <author>
+            <name>Daniel AJ Sokolov</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Der europäische Bezahldienst Wero hat einen großen Partner gewonnen: Den niederländischen Zahlungsdienstleister Adyen.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Bezahldienst-Wero-haelt-Einzug-bei-Adyen-11548710.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/5/2/7/shutterstock_2662120995-a15674326e030c35.jpeg" class="webfeedsFeaturedVisual" alt="Wero-Logo auf einem Smartphone" /></a></p><p>Der europäische Bezahldienst Wero hat einen großen Partner gewonnen: Den niederländischen Zahlungsdienstleister Adyen.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Geldwäsche für Conti und Liebesbetrüger: Verdächtige Russen in Serbien verhaftet]]></title>
+        <id>http://heise.de/-11548686</id>
+        <updated>2026-12-03T22:23:00+01:00</updated>
+        <published>2026-12-03T22:23:00+01:00</published>
+        <link href="https://www.heise.de/news/BKA-gelingt-schwerer-Schlag-gegen-Geldwaesche-mit-Kryptowaehrungen-11548686.html?seite=all"/>
+        <author>
+            <name>Daniel AJ Sokolov</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Mehr als 271 Millionen Euro, zwölf Millionen Chat-Nachrichten, und detaillierte Buchhaltung konnten Ermittler festmachen. Außerdem mehrere Verdächtige.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/BKA-gelingt-schwerer-Schlag-gegen-Geldwaesche-mit-Kryptowaehrungen-11548686.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/5/1/5/shutterstock_1840858240-85b8ba1c286f8ec7.jpeg" class="webfeedsFeaturedVisual" alt="Geldscheine mit Kluppen zum Trocknen aufgehängt" /></a></p><p>Mehr als 271 Millionen Euro, zwölf Millionen Chat-Nachrichten, und detaillierte Buchhaltung konnten Ermittler festmachen. Außerdem mehrere Verdächtige.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[AOK zwingt Versicherte zu Smartphone-App für Portal-Login]]></title>
+        <id>http://heise.de/-11548455</id>
+        <updated>2026-12-03T21:04:00+01:00</updated>
+        <published>2026-12-03T21:04:00+01:00</published>
+        <link href="https://www.heise.de/news/AOK-zwingt-Versicherte-zu-Smartphone-App-fuer-Portal-Login-11548455.html?seite=all"/>
+        <author>
+            <name>Marie-Claire Koch</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Wer „Meine AOK“ nutzen will, braucht jetzt zwingend ein Smartphone mit der App „AOK Ident“ und eine GesundheitsID.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/AOK-zwingt-Versicherte-zu-Smartphone-App-fuer-Portal-Login-11548455.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/3/9/8/Screenshot_2026-12-03_at_20-21-26_Screenshot_20260928_082210_AOK_Ident.jpg__JPEG-Grafik_1080____2340_Pixel__-_Skaliert__31__-f33e7a8379234858.png" class="webfeedsFeaturedVisual" alt="AOK GesundheitsID" /></a></p><p>Wer „Meine AOK“ nutzen will, braucht jetzt zwingend ein Smartphone mit der App „AOK Ident“ und eine GesundheitsID.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Die besten Saugroboter im Test: Aufzug für den Mopp, Greifarm für die Socke]]></title>
+        <id>http://heise.de/-11548389</id>
+        <updated>2026-12-03T20:00:00+01:00</updated>
+        <published>2026-12-03T20:00:00+01:00</published>
+        <link href="https://www.heise.de/bestenlisten/testsieger/die-besten-saugroboter-im-test-aufzug-fuer-den-mopp-greifarm-fuer-die-socke/2dxtvlp?seite=all"/>
+        <summary type="html"><![CDATA[Saugroboter mit Wischfunktion erleichtern den Alltag. Wir zeigen die besten Modelle mit Reinigungsstation aus über 150 Tests.]]></summary>
+        <content type="html"><![CDATA[<p>Saugroboter mit Wischfunktion erleichtern den Alltag. Wir zeigen die besten Modelle mit Reinigungsstation aus über 150 Tests.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Bundeswehr plant Milliarden-Programm für Weltraumwaffen]]></title>
+        <id>http://heise.de/-11548465</id>
+        <updated>2026-12-03T19:15:00+01:00</updated>
+        <published>2026-12-03T19:15:00+01:00</published>
+        <link href="https://www.heise.de/news/Bundeswehr-plant-Milliarden-Programm-fuer-Weltraumwaffen-11548465.html?seite=all"/>
+        <author>
+            <name>Stefan Krempl</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Die Bundesregierung plant ein Gesamtprogramm über 6,7 Milliarden Euro, um erstmals Offensivfähigkeiten im Orbit aufzubauen.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Bundeswehr-plant-Milliarden-Programm-fuer-Weltraumwaffen-11548465.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/4/0/3/Weltraum-7e176372cdcd7369.jpeg" class="webfeedsFeaturedVisual" alt="Blick aus dem Weltall auf die Erdoberfläche mit Wolken und einem Teil einer Raumstation" /></a></p><p>Die Bundesregierung plant ein Gesamtprogramm über 6,7 Milliarden Euro, um erstmals Offensivfähigkeiten im Orbit aufzubauen.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[KI-Rechenzentren in Deutschland: Greenpeace-Liste schreckt Betreiber auf]]></title>
+        <id>http://heise.de/-11548495</id>
+        <updated>2026-12-03T18:36:00+01:00</updated>
+        <published>2026-12-03T18:36:00+01:00</published>
+        <link href="https://www.heise.de/news/KI-Rechenzentren-in-Deutschland-Greenpeace-Liste-schreckt-Betreiber-auf-11548495.html?seite=all"/>
+        <author>
+            <name>Christof Windeck</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Greenpeace bewertet 22 von 33 Projekten für KI-Rechenzentren als „mangelhaft“ oder „untragbar“. Branchenverbände halten dagegen, fordern aber auch Transparenz.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/KI-Rechenzentren-in-Deutschland-Greenpeace-Liste-schreckt-Betreiber-auf-11548495.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/4/1/8/Equnix-Ffm-2024-d9459a1e68e2a502.jpeg" class="webfeedsFeaturedVisual" alt="Blick auf Rechenzentren und Baukräne" /></a></p><p>Greenpeace bewertet 22 von 33 Projekten für KI-Rechenzentren als „mangelhaft“ oder „untragbar“. Branchenverbände halten dagegen, fordern aber auch Transparenz.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[„Europarechner“: Lautloser Mini-PC mit EU-Hardware]]></title>
+        <id>http://heise.de/-11548479</id>
+        <updated>2026-12-03T18:19:00+01:00</updated>
+        <published>2026-12-03T18:19:00+01:00</published>
+        <link href="https://www.heise.de/news/Europarechner-Lautloser-Mini-PC-mit-EU-Hardware-11548479.html?seite=all"/>
+        <author>
+            <name>Mark Mantel</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Extra Computer verwendet bei einem Mini-PC möglichst viele Komponenten aus Europa. Das Gehäuse wird in Deutschland gefräst.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Europarechner-Lautloser-Mini-PC-mit-EU-Hardware-11548479.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/4/1/0/exone_Business_Mini_EUROPA_X15_L_fterlos-8a65d98152bb3f64.jpeg" class="webfeedsFeaturedVisual" alt="Ein kompakter, silberner Mini-PC mit Anschlüssen an der Vorderseite auf schwarzen Standfüßen." /></a></p><p>Extra Computer verwendet bei einem Mini-PC möglichst viele Komponenten aus Europa. Das Gehäuse wird in Deutschland gefräst.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[So früh wie seit 15 Jahren nicht: Deutschlands Gasspeicher nur noch halb voll]]></title>
+        <id>http://heise.de/-11548339</id>
+        <updated>2026-12-03T18:17:00+01:00</updated>
+        <published>2026-12-03T18:17:00+01:00</published>
+        <link href="https://www.heise.de/news/Gasspeicher-nur-noch-halb-voll-Keine-Krise-aber-der-Puffer-wird-jetzt-kleiner-11548339.html?seite=all"/>
+        <author>
+            <name>Martin Holland</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Zu diesem Zeitpunkt so stark geleert waren Deutschlands Gasspeicher seit mindestens 15 Jahren nicht mehr. Ein Anlass für Wachsamkeit, sagen Experten.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Gasspeicher-nur-noch-halb-voll-Keine-Krise-aber-der-Puffer-wird-jetzt-kleiner-11548339.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/3/4/0/shutterstock_2190282411-e45d3edc65faf1df.jpeg" class="webfeedsFeaturedVisual" alt="Zählwerk eines Gasmessgeräts der Marke Pipersberg mit Ziffern" /></a></p><p>Zu diesem Zeitpunkt so stark geleert waren Deutschlands Gasspeicher seit mindestens 15 Jahren nicht mehr. Ein Anlass für Wachsamkeit, sagen Experten.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Technik für Kinder: Makey & Friends geht in die zweite Runde]]></title>
+        <id>http://heise.de/-11548295</id>
+        <updated>2026-12-03T18:10:00+01:00</updated>
+        <published>2026-12-03T18:10:00+01:00</published>
+        <link href="https://www.heise.de/news/Technik-fuer-Kinder-Makey-Friends-geht-in-die-zweite-Runde-11548295.html?seite=all"/>
+        <author>
+            <name>Alexander Preczek</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Die zweite Ausgabe von „Makey & Friends“ lädt Kinder von fünf bis zehn Jahren mit Comics, Rätseln und Bastelprojekten zum Entdecken von Technik ein.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Technik-fuer-Kinder-Makey-Friends-geht-in-die-zweite-Runde-11548295.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/3/1/8/MaF_5Freunde-dd6ece7f686229b9.jpeg" class="webfeedsFeaturedVisual" alt="Makey und seine Freunde: Fünf Roboter" /></a></p><p>Die zweite Ausgabe von „Makey & Friends“ lädt Kinder von fünf bis zehn Jahren mit Comics, Rätseln und Bastelprojekten zum Entdecken von Technik ein.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[„Marvel’s Iron Man“: EA zeigt erstmals sein neues Superheldenspiel]]></title>
+        <id>http://heise.de/-11548487</id>
+        <updated>2026-12-03T17:59:00+01:00</updated>
+        <published>2026-12-03T17:59:00+01:00</published>
+        <link href="https://www.heise.de/news/Marvel-s-Iron-Man-EA-zeigt-erstmals-sein-neues-Superheldenspiel-11548487.html?seite=all"/>
+        <author>
+            <name>Josef Erl</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Vier Jahre nach der Ankündigung zeigt Electronic Arts erste Spielszenen aus „Marvel’s Iron Man“. 2027 soll der Held durch Chicagos Häuserschluchten gleiten.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Marvel-s-Iron-Man-EA-zeigt-erstmals-sein-neues-Superheldenspiel-11548487.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/4/1/4/EA-Marvel-Iron-Man-Trailer-5d11f57d84f8ba52.jpeg" class="webfeedsFeaturedVisual" alt="Nahaufnahme des rot-goldenen Kampfanzugs mit leuchtenden Augenpartien im Action-Adventure Marvel’s Iron Man von EA und Motive Studio." /></a></p><p>Vier Jahre nach der Ankündigung zeigt Electronic Arts erste Spielszenen aus „Marvel’s Iron Man“. 2027 soll der Held durch Chicagos Häuserschluchten gleiten.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[heise+ | Atombombe im All: Welche Kettenreaktion eine Explosion auslösen würde]]></title>
+        <id>http://heise.de/-11547603</id>
+        <updated>2026-12-03T17:50:00+01:00</updated>
+        <published>2026-12-03T17:50:00+01:00</published>
+        <link href="https://www.heise.de/hintergrund/Atombombe-im-All-Welche-Kettenreaktion-eine-Explosion-ausloesen-wuerde-11547603.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"/>
+        <author>
+            <name>Werner Pluta</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Westliche Militärs und Geheimdienste verdächtigen Russland, eine Atombombe im Orbit stationieren zu wollen. Würde sie gezündet, hätte das immense Auswirkungen.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/hintergrund/Atombombe-im-All-Welche-Kettenreaktion-eine-Explosion-ausloesen-wuerde-11547603.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/9/6/8/shutterstock_2799122933-b0ca2edf071a8425.jpeg" class="webfeedsFeaturedVisual" alt="Eine digitale Weltkugel mit Netzstrukturen und Satellitenbahnen im Weltraum." /></a></p><p>Westliche Militärs und Geheimdienste verdächtigen Russland, eine Atombombe im Orbit stationieren zu wollen. Würde sie gezündet, hätte das immense Auswirkungen.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[ZVEI-Studie: Elektroindustrie braucht bis 2035 deutlich mehr Rohstoffe]]></title>
+        <id>http://heise.de/-11548407</id>
+        <updated>2026-12-03T17:44:00+01:00</updated>
+        <published>2026-12-03T17:44:00+01:00</published>
+        <link href="https://www.heise.de/news/ZVEI-Studie-Elektroindustrie-braucht-bis-2035-deutlich-mehr-Rohstoffe-11548407.html?seite=all"/>
+        <author>
+            <name>Stefan Krempl</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Die Elektrifizierung wird den Rohstoffbedarf der deutschen Elektro- und Digitalindustrie bis 2035 deutlich ansteigen lassen. Der ZVEI warnt vor Engpässen.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/ZVEI-Studie-Elektroindustrie-braucht-bis-2035-deutlich-mehr-Rohstoffe-11548407.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/3/7/4/SelteneErden-bbb397c43878e566.jpeg" class="webfeedsFeaturedVisual" alt="Eine Hand hält einen Silberklumpen vor einer Ansammlung weiterer Klumpen." /></a></p><p>Die Elektrifizierung wird den Rohstoffbedarf der deutschen Elektro- und Digitalindustrie bis 2035 deutlich ansteigen lassen. Der ZVEI warnt vor Engpässen.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Von Kindeswohlgefährdung bis Gefahrenlagen: KI darf in Bayern jetzt entscheiden]]></title>
+        <id>http://heise.de/-11531630</id>
+        <updated>2026-12-03T17:19:00+01:00</updated>
+        <published>2026-12-03T17:19:00+01:00</published>
+        <link href="https://www.heise.de/news/Bayern-erlaubt-KI-auch-fuer-Entscheidungen-wie-Kindeswohlgefaehrdung-11531630.html?seite=all"/>
+        <author>
+            <name>Carolin Riethmüller</name>
+        </author>
+        
+        <summary type="html"><![CDATA[In Bayern darf KI künftig auch Entscheidungen in der Verwaltung treffen, bei denen es keine eindeutige Antwort gibt. Der Landtag hat das Gesetz verabschiedet.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Bayern-erlaubt-KI-auch-fuer-Entscheidungen-wie-Kindeswohlgefaehrdung-11531630.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/4/8/9/2/Verwaltung-21309cd3dda4d8ec.jpeg" class="webfeedsFeaturedVisual" alt="Verschwommene Silhouetten vor einem Schreibtisch" /></a></p><p>In Bayern darf KI künftig auch Entscheidungen in der Verwaltung treffen, bei denen es keine eindeutige Antwort gibt. Der Landtag hat das Gesetz verabschiedet.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Amazon entfernt gefährliche KI-Spielzeuge aus dem Sortiment]]></title>
+        <id>http://heise.de/-11548267</id>
+        <updated>2026-12-03T17:04:00+01:00</updated>
+        <published>2026-12-03T17:04:00+01:00</published>
+        <link href="https://www.heise.de/news/Amazon-entfernt-gefaehrliche-KI-Spielzeuge-aus-dem-Sortiment-11548267.html?seite=all"/>
+        <author>
+            <name>Jörg Breithut</name>
+        </author>
+        
+        <summary type="html"><![CDATA[KI-Spielzeuge bei Amazon gaben Tipps zum Streichholzanzünden oder plauderten über Sex-Praktiken. Viele wurden nun aus dem Sortiment entfernt. ]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Amazon-entfernt-gefaehrliche-KI-Spielzeuge-aus-dem-Sortiment-11548267.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/3/0/4/shutterstock_2679884749-452bf230f3372e06.jpeg" class="webfeedsFeaturedVisual" alt="Bausteine mit den Buchstaben A und I auf weißem Hintergrund" /></a></p><p>KI-Spielzeuge bei Amazon gaben Tipps zum Streichholzanzünden oder plauderten über Sex-Praktiken. Viele wurden nun aus dem Sortiment entfernt. </p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Bärtierchen überleben auf dem Mars über 1000 Jahre, wenn man sie schützt]]></title>
+        <id>http://heise.de/-11547440</id>
+        <updated>2026-12-03T16:45:00+01:00</updated>
+        <published>2026-12-03T16:45:00+01:00</published>
+        <link href="https://www.heise.de/news/Baertierchen-ueberleben-auf-dem-Mars-ueber-1000-Jahre-wenn-man-sie-schuetzt-11547440.html?seite=all"/>
+        <author>
+            <name>Martin Holland</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Laut einer Forschungsgruppe könnten die Bärtierchen auf dem Mars mehr als 1000 Jahre überstehen und danach wieder zum Leben erwachen.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Baertierchen-ueberleben-auf-dem-Mars-ueber-1000-Jahre-wenn-man-sie-schuetzt-11547440.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/8/8/5/tardigrade-8353d4d589839ad4.jpeg" class="webfeedsFeaturedVisual" alt="Ein Bärtierchen unter dem Mikroskop" /></a></p><p>Laut einer Forschungsgruppe könnten die Bärtierchen auf dem Mars mehr als 1000 Jahre überstehen und danach wieder zum Leben erwachen.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Fritzboxen und Repeater werden ab Januar teurer]]></title>
+        <id>http://heise.de/-11547896</id>
+        <updated>2026-12-03T16:10:00+01:00</updated>
+        <published>2026-12-03T16:10:00+01:00</published>
+        <link href="https://www.heise.de/news/Fritzboxen-und-Repeater-werden-ab-Januar-teurer-11547896.html?seite=all"/>
+        <author>
+            <name>Mark Mantel</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Die Preisempfehlungen zahlreicher Fritz-Produkte steigen. Der Hersteller begründet das mit Speicherpreisen.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Fritzboxen-und-Repeater-werden-ab-Januar-teurer-11547896.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/1/1/7/FRITZBox_4630_Ambiente-c1e68392ada74cfa-5728a047f0bf3392.jpeg" class="webfeedsFeaturedVisual" alt="Ein Router steht auf einem Tisch in einem Wohnzimmer." /></a></p><p>Die Preisempfehlungen zahlreicher Fritz-Produkte steigen. Der Hersteller begründet das mit Speicherpreisen.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Reolink OMVI 2i Ultra im Test: 4K-Überwachungskamera mit Akku & Home Assistant]]></title>
+        <id>http://heise.de/-11548195</id>
+        <updated>2026-12-03T16:00:00+01:00</updated>
+        <published>2026-12-03T16:00:00+01:00</published>
+        <link href="https://www.heise.de/bestenlisten/testbericht/reolink-omvi-2i-ultra-im-test-4k-ueberwachungskamera-mit-akku-und-home-assistant/e8ybk1g?seite=all"/>
+        <summary type="html"><![CDATA[Zwei Linsen, Solarbetrieb und native Home-Assistant-Integration: Die OMVI 2i Ultra verspricht smarte Überwachung ohne Abo. Der Test klärt auf.]]></summary>
+        <content type="html"><![CDATA[<p>Zwei Linsen, Solarbetrieb und native Home-Assistant-Integration: Die OMVI 2i Ultra verspricht smarte Überwachung ohne Abo. Der Test klärt auf.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[AWS Continuum prüft Softwarepakete und erfasst KI-Agenten]]></title>
+        <id>http://heise.de/-11548121</id>
+        <updated>2026-12-03T15:47:00+01:00</updated>
+        <published>2026-12-03T15:47:00+01:00</published>
+        <link href="https://www.heise.de/news/AWS-Continuum-prueft-Softwarepakete-und-erfasst-KI-Agenten-11548121.html?seite=all"/>
+        <author>
+            <name>Vincent  Rittner</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Lieferkette, eigener Code und KI-Agenten: AWS erweitert seinen Sicherheitsdienst Continuum und stellt mit Project C2 ein Werkzeug zur Fehlersuche vor.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/AWS-Continuum-prueft-Softwarepakete-und-erfasst-KI-Agenten-11548121.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/2/3/0/ai-nerosymbo-hero1-amazon-news-1-adcc391d4dd7f210.jpeg" class="webfeedsFeaturedVisual" alt="Abstrakte Illustration mit verschiedenen Fenstern, Diagrammen und Kurven" /></a></p><p>Lieferkette, eigener Code und KI-Agenten: AWS erweitert seinen Sicherheitsdienst Continuum und stellt mit Project C2 ein Werkzeug zur Fehlersuche vor.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Microsoft erleichtert die Spieleentwicklung auf der Xbox]]></title>
+        <id>http://heise.de/-11548097</id>
+        <updated>2026-12-03T15:40:00+01:00</updated>
+        <published>2026-12-03T15:40:00+01:00</published>
+        <link href="https://www.heise.de/news/Microsoft-erleichtert-die-Spieleentwicklung-auf-der-Xbox-11548097.html?seite=all"/>
+        <author>
+            <name>Alexander Preczek</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Studios im ID@Xbox-Programm können reguläre Konsolen nun als GDK-Devkits freischalten. Auch Einreichung und Spieltests werden einfacher.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Microsoft-erleichtert-die-Spieleentwicklung-auf-der-Xbox-11548097.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/2/1/8/shutterstock_2507081119-c91c2d215ebe201a.jpeg" class="webfeedsFeaturedVisual" alt="Beleuchtetes Xbox-Logo an einer dunklen Wand." /></a></p><p>Studios im ID@Xbox-Programm können reguläre Konsolen nun als GDK-Devkits freischalten. Auch Einreichung und Spieltests werden einfacher.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Apple kürt beste Apps und Spiele 2026 – drei deutsche Sieger]]></title>
+        <id>http://heise.de/-11547846</id>
+        <updated>2026-12-03T15:00:00+01:00</updated>
+        <published>2026-12-03T15:00:00+01:00</published>
+        <link href="https://www.heise.de/news/App-Store-Awards-2026-Drei-Auszeichnungen-gehen-nach-Deutschland-11547846.html?seite=all"/>
+        <author>
+            <name>Malte Kirchner</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Apple hat die besten Apps und Spiele des Jahres gekürt. Unter den 17 Gewinnern sind drei Titel aus Deutschland, darunter ein alter Bekannter auf dem Mac.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/App-Store-Awards-2026-Drei-Auszeichnungen-gehen-nach-Deutschland-11547846.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/0/9/2/appstoreaward-b2566f6e2f1aa3fb.jpeg" class="webfeedsFeaturedVisual" alt="Das App-Store-Logo als dreidimensionales weißes Objekt vor blauem Hintergrund." /></a></p><p>Apple hat die besten Apps und Spiele des Jahres gekürt. Unter den 17 Gewinnern sind drei Titel aus Deutschland, darunter ein alter Bekannter auf dem Mac.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Milliardenschaden durch Betrug: Brüssel nimmt Facebook und Instagram ins Visier]]></title>
+        <id>http://heise.de/-11547963</id>
+        <updated>2026-12-03T14:42:00+01:00</updated>
+        <published>2026-12-03T14:42:00+01:00</published>
+        <link href="https://www.heise.de/news/Fake-Werbung-EU-Kommission-sieht-Instagram-und-Facebook-in-der-Pflicht-11547963.html?seite=all"/>
+        <author>
+            <name>Falk Steiner</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Die beiden Meta-Plattformen gehen laut EU-Kommission nicht entschlossen genug gegen Betrugsanzeigen vor. Es geht um Milliarden.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Fake-Werbung-EU-Kommission-sieht-Instagram-und-Facebook-in-der-Pflicht-11547963.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/1/5/1/shutterstock_2620925129-920427af373681fe.jpeg" class="webfeedsFeaturedVisual" alt="Smartphone-Display mit Instagram-Logo, auf einer Tastatur liegend." /></a></p><p>Die beiden Meta-Plattformen gehen laut EU-Kommission nicht entschlossen genug gegen Betrugsanzeigen vor. Es geht um Milliarden.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Primärversorgung: KV Hamburg will E-Überweisungen unabhängig von der ePA]]></title>
+        <id>http://heise.de/-11538062</id>
+        <updated>2026-12-03T14:31:00+01:00</updated>
+        <published>2026-12-03T14:31:00+01:00</published>
+        <link href="https://www.heise.de/news/Primaerversorgung-KV-Hamburg-will-E-Ueberweisungen-unabhaengig-von-der-ePA-11538062.html?seite=all"/>
+        <author>
+            <name>Marie-Claire Koch</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Die ePA-App soll einen weiteren Weg zum Arzttermin bieten. Die KV Hamburg will die 116117 als gleichwertigen Zugang und einen eigenen E-Überweisungsdienst.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Primaerversorgung-KV-Hamburg-will-E-Ueberweisungen-unabhaengig-von-der-ePA-11538062.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/8/1/4/6/roos-e25f1e6e51ec6c1c.jpeg" class="webfeedsFeaturedVisual" alt="Caroline Roos an einem Rednerpult" /></a></p><p>Die ePA-App soll einen weiteren Weg zum Arzttermin bieten. Die KV Hamburg will die 116117 als gleichwertigen Zugang und einen eigenen E-Überweisungsdienst.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Neue Schutzfunktionen für Pixel- und weitere Android-Smartphones]]></title>
+        <id>http://heise.de/-11547868</id>
+        <updated>2026-12-03T14:05:00+01:00</updated>
+        <published>2026-12-03T14:05:00+01:00</published>
+        <link href="https://www.heise.de/news/Android-17-QPR2-Google-baut-Sicherheitsfunktionen-aus-11547868.html?seite=all"/>
+        <author>
+            <name>Andreas Floemer</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Mit Android 17 QPR 2 erweitert Google die Sicherheitsfunktionen von Android und sortiert einige davon um.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Android-17-QPR2-Google-baut-Sicherheitsfunktionen-aus-11547868.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/1/0/3/android-bugdroid-schloss-6685cd28a2fdd995.jpeg" class="webfeedsFeaturedVisual" alt="Grüne Android-Figur vor Schloss-Symbol" /></a></p><p>Mit Android 17 QPR 2 erweitert Google die Sicherheitsfunktionen von Android und sortiert einige davon um.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[BMW und Mini bringen Apple Music ohne Smartphone ins Auto]]></title>
+        <id>http://heise.de/-11547852</id>
+        <updated>2026-12-03T14:03:00+01:00</updated>
+        <published>2026-12-03T14:03:00+01:00</published>
+        <link href="https://www.heise.de/news/Apple-Music-kommt-direkt-in-die-Infotainmentsysteme-von-BMW-und-Mini-11547852.html?seite=all"/>
+        <author>
+            <name>Alexander Preczek</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Apple Music ist nun auch direkt in rund zwei Millionen BMW- und Mini-Fahrzeugen verfügbar. Entsprechend ausgestattete BMWs unterstützen Dolby Atmos.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Apple-Music-kommt-direkt-in-die-Infotainmentsysteme-von-BMW-und-Mini-11547852.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/0/9/5/1920_DI25_000277653_4-acf59f67bfb055dd.jpeg" class="webfeedsFeaturedVisual" alt="BMW-Fahrzeug mit Apple Music" /></a></p><p>Apple Music ist nun auch direkt in rund zwei Millionen BMW- und Mini-Fahrzeugen verfügbar. Entsprechend ausgestattete BMWs unterstützen Dolby Atmos.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[heise-Angebot: iX-Workshop: Microsoft 365 Copilot für IT-Administratoren]]></title>
+        <id>http://heise.de/-11533400</id>
+        <updated>2026-12-03T14:00:00+01:00</updated>
+        <published>2026-12-03T14:00:00+01:00</published>
+        <link href="https://www.heise.de/news/iX-Workshop-Microsoft-365-Copilot-fuer-IT-Administratoren-11533400.html?seite=all"/>
+        <author>
+            <name>Ilona Krause</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Lernen Sie, wie Sie Microsoft 365 Copilot sicher und datenschutzkonform implementieren.
+]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/iX-Workshop-Microsoft-365-Copilot-fuer-IT-Administratoren-11533400.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/5/7/8/4/microsoft_365_copilot_fuer_it-administratoren_ticker-1920x1080px-e55a0d0e8757b3e3.png" class="webfeedsFeaturedVisual" alt="Microsoft 365 Copilot für IT-Administratoren" /></a></p><p>Lernen Sie, wie Sie Microsoft 365 Copilot sicher und datenschutzkonform implementieren.
+</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[JetBrains TeamCity: Angreifer können durch Lücke Builds manipulieren]]></title>
+        <id>http://heise.de/-11547802</id>
+        <updated>2026-12-03T13:52:00+01:00</updated>
+        <published>2026-12-03T13:52:00+01:00</published>
+        <link href="https://www.heise.de/news/JetBrains-TeamCity-Angreifer-koennen-durch-Luecke-Builds-manipulieren-11547802.html?seite=all"/>
+        <author>
+            <name>Dirk Knop</name>
+        </author>
+        
+        <summary type="html"><![CDATA[JetBrains warnt vor einer Lücke in TeamCity On-Premises. Angreifer aus dem Netz können Build-Bots imitieren und etwa Secrets abgreifen.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/JetBrains-TeamCity-Angreifer-koennen-durch-Luecke-Builds-manipulieren-11547802.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/0/7/0/shutterstock_1024804060-82eb26f154c33ca7.jpeg" class="webfeedsFeaturedVisual" alt="Eine Hand tippt auf das Display eines Tablets" /></a></p><p>JetBrains warnt vor einer Lücke in TeamCity On-Premises. Angreifer aus dem Netz können Build-Bots imitieren und etwa Secrets abgreifen.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Heretic-Entwickler Philipp Emanuel Weidmann ist tot]]></title>
+        <id>http://heise.de/-11547744</id>
+        <updated>2026-12-03T13:48:00+01:00</updated>
+        <published>2026-12-03T13:48:00+01:00</published>
+        <link href="https://www.heise.de/news/Heretic-Entwickler-Philipp-Emanuel-Weidmann-ist-tot-11547744.html?seite=all"/>
+        <author>
+            <name>Hartmut Gieselmann</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Der Mathematiker entwickelte die meistgenutzte Software zur Entfernung von Inhaltsschranken in KI-Modellen. Er starb mit 41 Jahren im indischen Bhopal.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Heretic-Entwickler-Philipp-Emanuel-Weidmann-ist-tot-11547744.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/0/4/1/portrait_Weidmann-a0e1a381a1f7e465.jpeg" class="webfeedsFeaturedVisual" alt="Mensch schaut in Sonnenuntergang" /></a></p><p>Der Mathematiker entwickelte die meistgenutzte Software zur Entfernung von Inhaltsschranken in KI-Modellen. Er starb mit 41 Jahren im indischen Bhopal.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Tschüss, Jira Server: OpenProject 18 übernimmt Sprints, Labels und Zeiten]]></title>
+        <id>http://heise.de/-11547675</id>
+        <updated>2026-12-03T13:42:00+01:00</updated>
+        <published>2026-12-03T13:42:00+01:00</published>
+        <link href="https://www.heise.de/news/OpenProject-18-holt-Sprints-Labels-und-Zeiten-aus-Jira-Server-11547675.html?seite=all"/>
+        <author>
+            <name>Moritz Förster</name>
+        </author>
+        
+        <summary type="html"><![CDATA[OpenProject 18 erleichtert den Wechsel von Jira Server, öffnet den MCP-Server für die Community Edition und ergänzt Sprintberichte sowie Typvarianten.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/OpenProject-18-holt-Sprints-Labels-und-Zeiten-aus-Jira-Server-11547675.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/0/0/5/openproject-release-18-0_1920x1200_ausschnitt-d3c0398c2be8a875.jpeg" class="webfeedsFeaturedVisual" alt="OpenProject 18.0 Release Grafik mit Text Agile reporting and beyond" /></a></p><p>OpenProject 18 erleichtert den Wechsel von Jira Server, öffnet den MCP-Server für die Community Edition und ergänzt Sprintberichte sowie Typvarianten.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Apples HomeView: Schwer zu kriegen – und mit neuer Software]]></title>
+        <id>http://heise.de/-11547049</id>
+        <updated>2026-12-03T13:26:00+01:00</updated>
+        <published>2026-12-03T13:26:00+01:00</published>
+        <link href="https://www.heise.de/news/Apple-HomeView-bekommt-ein-Update-und-ist-erst-ab-Januar-wieder-erhaeltlich-11547049.html?seite=all"/>
+        <author>
+            <name>Ben Schwan</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Bei Apples neuer Heimzentrale, die es in der EU noch nicht zu kaufen gibt, kommt die Produktion nicht hinterher. Dafür gibt es ein weiteres Softwareupdate.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Apple-HomeView-bekommt-ein-Update-und-ist-erst-ab-Januar-wieder-erhaeltlich-11547049.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/6/8/6/aufmacher-1796298585652-68d8c9ba61c00660.png" class="webfeedsFeaturedVisual" alt="HomeView, hier in zweifacher Ausführung" /></a></p><p>Bei Apples neuer Heimzentrale, die es in der EU noch nicht zu kaufen gibt, kommt die Produktion nicht hinterher. Dafür gibt es ein weiteres Softwareupdate.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[„Ältere Versionen“: Auch Telegram-Chef warnte vor iOS-Malware]]></title>
+        <id>http://heise.de/-11547732</id>
+        <updated>2026-12-03T12:58:00+01:00</updated>
+        <published>2026-12-03T12:58:00+01:00</published>
+        <link href="https://www.heise.de/news/Aeltere-Versionen-Auch-Telegram-Chef-warnte-vor-iOS-Malware-11547732.html?seite=all"/>
+        <author>
+            <name>Ben Schwan</name>
+        </author>
+        
+        <summary type="html"><![CDATA[WhatsApp-Boss Kunal Shah warnt vor einer schwerwiegenden iOS-Lücke, Telegram-Chef Pavel Durov auch. Beide nennen wenig Details.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Aeltere-Versionen-Auch-Telegram-Chef-warnte-vor-iOS-Malware-11547732.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/0/3/5/shutterstock_2560086475-6fa66bd650ee4835.jpeg" class="webfeedsFeaturedVisual" alt="Logo von Telegram auf einem Smartphone, das auf einer rot leuchtenden Tastatur liegt" /></a></p><p>WhatsApp-Boss Kunal Shah warnt vor einer schwerwiegenden iOS-Lücke, Telegram-Chef Pavel Durov auch. Beide nennen wenig Details.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Tiefster Stand seit über zwei Jahren: Bitcoin fällt in Stunden um 10 Prozent]]></title>
+        <id>http://heise.de/-11547671</id>
+        <updated>2026-12-03T12:50:00+01:00</updated>
+        <published>2026-12-03T12:50:00+01:00</published>
+        <link href="https://www.heise.de/news/Unter-53-000-Dollar-Sorge-um-Verschluesselung-drueckt-Bitcoin-auf-Zweijahrestief-11547671.html?seite=all"/>
+        <author>
+            <name>Martin Holland</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Nach einer NSA-Warnung und vagen Andeutungen im Netz ist der Bitcoin-Kurs am Donnerstag abgesackt. Aktuell steht er bei rund 53.000 US-Dollar.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Unter-53-000-Dollar-Sorge-um-Verschluesselung-drueckt-Bitcoin-auf-Zweijahrestief-11547671.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/0/0/3/shutterstock_2741356629-6a45f371d267fa40.jpeg" class="webfeedsFeaturedVisual" alt="Ein rot leuchtender Aktienkurschart mit fallenden Kerzendiagrammen." /></a></p><p>Nach einer NSA-Warnung und vagen Andeutungen im Netz ist der Bitcoin-Kurs am Donnerstag abgesackt. Aktuell steht er bei rund 53.000 US-Dollar.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Fritz: KI liefert 5000 Funde in FritzOS]]></title>
+        <id>http://heise.de/-11547647</id>
+        <updated>2026-12-03T12:36:00+01:00</updated>
+        <published>2026-12-03T12:36:00+01:00</published>
+        <link href="https://www.heise.de/news/Fritz-KI-liefert-5000-Funde-in-FritzOS-11547647.html?seite=all"/>
+        <author>
+            <name>Dirk Knop</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Fritz setzt in der Entwicklung KI zur Schwachstellensuche ein. 5000 Funde gab es schon, nicht alle sind Sicherheitslücken.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Fritz-KI-liefert-5000-Funde-in-FritzOS-11547647.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/9/9/1/testfritz_115870_ea_jg_pr2-6fcc01da5e5ded47.jpeg" class="webfeedsFeaturedVisual" alt="Ein weißer WLAN-Router liegt auf einer hellen Oberfläche" /></a></p><p>Fritz setzt in der Entwicklung KI zur Schwachstellensuche ein. 5000 Funde gab es schon, nicht alle sind Sicherheitslücken.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[AWS erweitert Tools für agentische Entwicklung: Kiro Crew, Project C2, Amplify ]]></title>
+        <id>http://heise.de/-11547276</id>
+        <updated>2026-12-03T12:04:00+01:00</updated>
+        <published>2026-12-03T12:04:00+01:00</published>
+        <link href="https://www.heise.de/news/AWS-erweitert-Tools-fuer-agentische-Entwicklung-Kiro-Crew-Project-C2-Amplify-11547276.html?seite=all"/>
+        <author>
+            <name>Vincent  Rittner</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Geteilte Agenten-Crews, Fehlersuche per Beweisverfahren und ein neues Amplify: Mit drei Werkzeugen zielt AWS auf Entwickler, die mit KI-Agenten arbeiten.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/AWS-erweitert-Tools-fuer-agentische-Entwicklung-Kiro-Crew-Project-C2-Amplify-11547276.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/8/0/1/shutterstock_1626983506-3ee56ded4ab8229c.jpeg" class="webfeedsFeaturedVisual" alt="Beleuchteter AWS-Schriftzug mit dem typischen Amazon-Pfeil darunter" /></a></p><p>Geteilte Agenten-Crews, Fehlersuche per Beweisverfahren und ein neues Amplify: Mit drei Werkzeugen zielt AWS auf Entwickler, die mit KI-Agenten arbeiten.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[heise-Angebot: Apple-MDM mit Microsoft Intune – von der Einrichtung bis zur Absicherung]]></title>
+        <id>http://heise.de/-11543117</id>
+        <updated>2026-12-03T12:00:00+01:00</updated>
+        <published>2026-12-03T12:00:00+01:00</published>
+        <link href="https://www.heise.de/news/Apple-MDM-mit-Microsoft-Intune-von-der-Einrichtung-bis-zur-Absicherung-11543117.html?seite=all"/>
+        <author>
+            <name>Inge Schwabe</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Lernen Sie an zwei Terminen, wie Sie Apple-Geräte in Intune einbinden, Apps verteilen und Sicherheitsvorgaben umsetzen. Die Webinare sind auch einzeln buchbar. ]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Apple-MDM-mit-Microsoft-Intune-von-der-Einrichtung-bis-zur-Absicherung-11543117.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/0/7/0/6/Microsoft-Intune_ticker_1920x1080_1-b1dce1bb51a110ef.png" class="webfeedsFeaturedVisual" alt="" /></a></p><p>Lernen Sie an zwei Terminen, wie Sie Apple-Geräte in Intune einbinden, Apps verteilen und Sicherheitsvorgaben umsetzen. Die Webinare sind auch einzeln buchbar. </p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[„Fortnite“ läuft jetzt unter Linux – aber nicht auf Steam Deck und Steam Machine]]></title>
+        <id>http://heise.de/-11547623</id>
+        <updated>2026-12-03T11:47:00+01:00</updated>
+        <published>2026-12-03T11:47:00+01:00</published>
+        <link href="https://www.heise.de/news/Fortnite-laeuft-jetzt-unter-Linux-aber-nicht-auf-Steam-Deck-und-Steam-Machine-11547623.html?seite=all"/>
+        <author>
+            <name>Josef Erl</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Epic Games ermöglicht mit einem neuen Cheat-Schutz den Betrieb von „Fortnite“ unter Linux. Valves Steam-Hardware bleibt aber noch außen vor.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Fortnite-laeuft-jetzt-unter-Linux-aber-nicht-auf-Steam-Deck-und-Steam-Machine-11547623.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/9/7/9/Fortnite-Linux-0359474d19486d14.jpeg" class="webfeedsFeaturedVisual" alt="Ein Spieler mit Kopfhörern sitzt vor einem Laptop, auf dessen Bildschirm die Multiplayer-Lobby von Fortnite zu sehen ist." /></a></p><p>Epic Games ermöglicht mit einem neuen Cheat-Schutz den Betrieb von „Fortnite“ unter Linux. Valves Steam-Hardware bleibt aber noch außen vor.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[heise+ | Port ohne Lizenz: Wie Modder GTA 6 von der Xbox auf den PC holen wollen]]></title>
+        <id>http://heise.de/-11542685</id>
+        <updated>2026-12-03T11:44:00+01:00</updated>
+        <published>2026-12-03T11:44:00+01:00</published>
+        <link href="https://www.heise.de/hintergrund/Port-ohne-Lizenz-Wie-Modder-GTA-6-von-der-Xbox-auf-den-PC-holen-wollen-11542685.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"/>
+        <author>
+            <name>Dennis Schirrmacher</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Nach einem Leak startet „GTA 6“ schon auf dem PC – inoffiziell. Wie die Ports funktionieren, wie gut sie laufen, welche Rolle KI spielt und was Nutzern droht.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/hintergrund/Port-ohne-Lizenz-Wie-Modder-GTA-6-von-der-Xbox-auf-den-PC-holen-wollen-11542685.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/0/4/8/6/des.GTA6-00000000-jnac_ONLINE-d41d8cd98f00b204.jpeg" class="webfeedsFeaturedVisual" alt="Ein Monitor zeigt eine Spielszene mit drei Personen vor Polizeifahrzeugen" /></a></p><p>Nach einem Leak startet „GTA 6“ schon auf dem PC – inoffiziell. Wie die Ports funktionieren, wie gut sie laufen, welche Rolle KI spielt und was Nutzern droht.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Siri AI: Apple plant offenbar (sehr) strenge Limits für Nichtzahler]]></title>
+        <id>http://heise.de/-11546937</id>
+        <updated>2026-12-03T11:35:00+01:00</updated>
+        <published>2026-12-03T11:35:00+01:00</published>
+        <link href="https://www.heise.de/news/Siri-AI-Apple-plant-offenbar-sehr-strenge-Limits-fuer-Nichtzahler-11546937.html?seite=all"/>
+        <author>
+            <name>Ben Schwan</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Im Code von iOS 27 Beta 3 finden sich Informationen, wie viele Token Nutzer ohne und mit Bezahlung verbraten dürfen. Die Grenzen sind offenbar eng.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Siri-AI-Apple-plant-offenbar-sehr-strenge-Limits-fuer-Nichtzahler-11546937.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/6/3/0/sstk-2796378879-das-siri-ai-logo-wird-am-8-juni-2026-in-bangalor-e93526b2566eb5ac.jpeg" class="webfeedsFeaturedVisual" alt="Siri AI auf einem iPhone (Illustration)" /></a></p><p>Im Code von iOS 27 Beta 3 finden sich Informationen, wie viele Token Nutzer ohne und mit Bezahlung verbraten dürfen. Die Grenzen sind offenbar eng.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Mastodon 5: Umfassendes Redesign des Webinterfaces]]></title>
+        <id>http://heise.de/-11547499</id>
+        <updated>2026-12-03T11:27:00+01:00</updated>
+        <published>2026-12-03T11:27:00+01:00</published>
+        <link href="https://www.heise.de/news/Mastodon-5-0-Soziales-Netzwerk-mit-neuem-Design-und-vereinfachter-Bedienung-11547499.html?seite=all"/>
+        <author>
+            <name>Malte Kirchner</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Mit Version 5.0 erneuert Mastodon sein Webinterface grundlegend – neue Begriffe, Icons und Funktionen sollen den Einstieg erleichtern.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Mastodon-5-0-Soziales-Netzwerk-mit-neuem-Design-und-vereinfachter-Bedienung-11547499.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/9/1/6/hero-40dd0c7498c0fb90.png" class="webfeedsFeaturedVisual" alt="Ansichten einer Social-Media-App auf verschiedenen Geräten" /></a></p><p>Mit Version 5.0 erneuert Mastodon sein Webinterface grundlegend – neue Begriffe, Icons und Funktionen sollen den Einstieg erleichtern.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[heise+ | Autonomes Fahren ausprobiert: Waymo kommt nach Las Vegas]]></title>
+        <id>http://heise.de/-11539911</id>
+        <updated>2026-12-03T11:07:00+01:00</updated>
+        <published>2026-12-03T11:07:00+01:00</published>
+        <link href="https://www.heise.de/hintergrund/Autonomes-Fahren-ausprobiert-Waymo-kommt-nach-Las-Vegas-11539911.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"/>
+        <author>
+            <name>Ben Schwan</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Googles autonom fahrender Taxidienst erobert die Casino- und Kongressstadt – mit neuen chinesischen Fahrzeugen und gewissem Frustfaktor, wie unser Test zeigt.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/hintergrund/Autonomes-Fahren-ausprobiert-Waymo-kommt-nach-Las-Vegas-11539911.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/9/0/7/6/aufmacher-1795995531695-9e596f8825292d66.png" class="webfeedsFeaturedVisual" alt="Waymo-Fahrzeug von Zeekr" /></a></p><p>Googles autonom fahrender Taxidienst erobert die Casino- und Kongressstadt – mit neuen chinesischen Fahrzeugen und gewissem Frustfaktor, wie unser Test zeigt.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[China hat kinetische Weltraumwaffe im Orbit getestet]]></title>
+        <id>http://heise.de/-11547503</id>
+        <updated>2026-12-03T11:05:00+01:00</updated>
+        <published>2026-12-03T11:05:00+01:00</published>
+        <link href="https://www.heise.de/news/China-hat-kinetische-Weltraumwaffe-im-Orbit-getestet-11547503.html?seite=all"/>
+        <author>
+            <name>Werner Pluta</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Laut Quellen aus US-Regierungskreisen hat China eine Weltraumwaffe in den Orbit geschossen und getestet.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/China-hat-kinetische-Weltraumwaffe-im-Orbit-getestet-11547503.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/9/1/8/shutterstock_2318006411-5801a66d267ad246.jpeg" class="webfeedsFeaturedVisual" alt="Rendering eine chinesischen und eines amerikanischen Satelliten im All" /></a></p><p>Laut Quellen aus US-Regierungskreisen hat China eine Weltraumwaffe in den Orbit geschossen und getestet.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[HPE setzt bei Nonstop auf Ethernet im Doppelpack]]></title>
+        <id>http://heise.de/-11547394</id>
+        <updated>2026-12-03T11:03:00+01:00</updated>
+        <published>2026-12-03T11:03:00+01:00</published>
+        <link href="https://www.heise.de/news/HPE-setzt-bei-Nonstop-auf-Ethernet-im-Doppelpack-11547394.html?seite=all"/>
+        <author>
+            <name>Harald Weiss</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Auf der Discover kündigt HPE neue Nonstop-Server, Alternativen zum DDR5-Ausbau, KI-Funktionen für Dateispeicher und eine lokale OpsRamp-Version an.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/HPE-setzt-bei-Nonstop-auf-Ethernet-im-Doppelpack-11547394.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/8/6/1/hpe_nonstop_ausschnitt-55d6e2a0dba6f2c7.jpeg" class="webfeedsFeaturedVisual" alt="Ein schwarzer Server-Rack steht auf dem Boden vor einer weißen Wand." /></a></p><p>Auf der Discover kündigt HPE neue Nonstop-Server, Alternativen zum DDR5-Ausbau, KI-Funktionen für Dateispeicher und eine lokale OpsRamp-Version an.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Datenschutz: Landesbeauftragte kritisieren Bundesregierung scharf]]></title>
+        <id>http://heise.de/-11547350</id>
+        <updated>2026-12-03T10:47:00+01:00</updated>
+        <published>2026-12-03T10:47:00+01:00</published>
+        <link href="https://www.heise.de/news/Datenschutz-Landesbeauftragte-kritisieren-Bundesregierung-scharf-11547350.html?seite=all"/>
+        <author>
+            <name>Falk Steiner</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Digitalwirtschaft und Bundesbeauftragter begrüßen die Eckpunkte des Kabinetts zur Reform der Datenschutzaufsicht – die Landesbeauftragten sind sauer.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Datenschutz-Landesbeauftragte-kritisieren-Bundesregierung-scharf-11547350.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/8/3/9/shutterstock_1483190885-d5d7deb5abc8332f.jpeg" class="webfeedsFeaturedVisual" alt="Wellenförmige Muster aus zahlreichen kleinen Punkten" /></a></p><p>Digitalwirtschaft und Bundesbeauftragter begrüßen die Eckpunkte des Kabinetts zur Reform der Datenschutzaufsicht – die Landesbeauftragten sind sauer.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Windows: Probleme nach Update, alte USB- und FireWire-Treiber fliegen raus]]></title>
+        <id>http://heise.de/-11547304</id>
+        <updated>2026-12-03T10:39:00+01:00</updated>
+        <published>2026-12-03T10:39:00+01:00</published>
+        <link href="https://www.heise.de/news/Windows-Probleme-nach-Update-alte-USB-und-FireWire-Treiber-fliegen-raus-11547304.html?seite=all"/>
+        <author>
+            <name>Dirk Knop</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Nach Windows-Updates starten manche Rechner mit einem bestimmten Treiber nicht mehr. Zudem friert Microsoft FireWire- und USB-Treiber ein.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Windows-Probleme-nach-Update-alte-USB-und-FireWire-Treiber-fliegen-raus-11547304.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/8/1/5/2025-05-14-Collage-Windows-Update-25904fe10fde972c.png" class="webfeedsFeaturedVisual" alt="Ein blauer Bildschirm mit sich kreuzenden schwarzen Balken voller grüner Schrift." /></a></p><p>Nach Windows-Updates starten manche Rechner mit einem bestimmten Treiber nicht mehr. Zudem friert Microsoft FireWire- und USB-Treiber ein.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Fahrradroboter des RAI meistert Trail-Abschnitte autonom]]></title>
+        <id>http://heise.de/-11547238</id>
+        <updated>2026-12-03T10:32:00+01:00</updated>
+        <published>2026-12-03T10:32:00+01:00</published>
+        <link href="https://www.heise.de/news/RAI-Autonomer-Fahrradroboter-bewaeltigt-Mountainbike-Trail-fast-11547238.html?seite=all"/>
+        <author>
+            <name>Oliver Bünte</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Ein Fahrradroboter absolviert Abschnitte eines einfachen Mountainbike-Trails autonom mit Geschwindigkeiten bis zu 18 km/h. Dahinter steckt das System TENa.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/RAI-Autonomer-Fahrradroboter-bewaeltigt-Mountainbike-Trail-fast-11547238.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/7/8/2/Tena-953537728754683b.jpeg" class="webfeedsFeaturedVisual" alt="Fahrrad-Roboter auf einem Trail. Rechts oben ist die Position auf einer Karte eingeblendet." /></a></p><p>Ein Fahrradroboter absolviert Abschnitte eines einfachen Mountainbike-Trails autonom mit Geschwindigkeiten bis zu 18 km/h. Dahinter steckt das System TENa.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Post-Quanten-Kryptografie: NSA und BSI drängen zum Umstieg]]></title>
+        <id>http://heise.de/-11547147</id>
+        <updated>2026-12-03T10:25:00+01:00</updated>
+        <published>2026-12-03T10:25:00+01:00</published>
+        <link href="https://www.heise.de/news/NSA-warnt-vor-KI-Entdeckungen-Militaer-soll-sofort-auf-Post-Quanten-umsteigen-11547147.html?seite=all"/>
+        <author>
+            <name>Sylvester Tremmel</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Eine Warnung der NSA löst erneute Befürchtungen um wichtige kryptografische Verfahren aus. Mangels Details sind konkrete Risiken allerdings unklar.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/NSA-warnt-vor-KI-Entdeckungen-Militaer-soll-sofort-auf-Post-Quanten-umsteigen-11547147.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/7/3/5/shutterstock_2769673529-5bfdfc542ca1ba12.jpeg" class="webfeedsFeaturedVisual" alt="NSA-Logo auf einem Smartphone, dahinter unscharf die US-Flagge" /></a></p><p>Eine Warnung der NSA löst erneute Befürchtungen um wichtige kryptografische Verfahren aus. Mangels Details sind konkrete Risiken allerdings unklar.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Kommunen im Visier von Cyberattacken – Lage bleibt angespannt]]></title>
+        <id>http://heise.de/-11547314</id>
+        <updated>2026-12-03T10:22:00+01:00</updated>
+        <published>2026-12-03T10:22:00+01:00</published>
+        <link href="https://www.heise.de/news/Cyberangriffe-auf-Kommunen-Wie-Staedte-ihre-IT-schuetzen-11547314.html?seite=all"/>
+        <author>
+            <name>dpa</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Cyberangriffe auf Parteien und Hochschulen machten Schlagzeilen. Aber auch kommunale Verwaltungen werden Opfer von IT-Attacken: Wie sind sie gewappnet?]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Cyberangriffe-auf-Kommunen-Wie-Staedte-ihre-IT-schuetzen-11547314.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/8/2/0/shutterstock_744158275-351c883e9f17f541.jpeg" class="webfeedsFeaturedVisual" alt="Hände durchsuchen Hängeregister in einer geöffneten Schublade." /></a></p><p>Cyberangriffe auf Parteien und Hochschulen machten Schlagzeilen. Aber auch kommunale Verwaltungen werden Opfer von IT-Attacken: Wie sind sie gewappnet?</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Nikon Z70 schließt die Lücke der D500 – mit Abstrichen]]></title>
+        <id>http://heise.de/-11547187</id>
+        <updated>2026-12-03T10:16:00+01:00</updated>
+        <published>2026-12-03T10:16:00+01:00</published>
+        <link href="https://www.heise.de/news/Nikon-Z70-41-Megapixel-DX-Kamera-vorgestellt-11547187.html?seite=all"/>
+        <author>
+            <name>Thomas Hoffmann</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Die Z70 besetzt Nikons lange verwaiste DX-Oberklasse. Gegen Fujifilms X-T6 punktet sie mit Tempo und 8K-Raw-Video – zu einem höheren Preis.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Nikon-Z70-41-Megapixel-DX-Kamera-vorgestellt-11547187.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/7/5/6/Nikon_Z70-39c6b73a73200e80.png" class="webfeedsFeaturedVisual" alt="Eine spiegellose Systemkamera von Nikon mit einem Objektiv auf einer ebenen Fläche." /></a></p><p>Die Z70 besetzt Nikons lange verwaiste DX-Oberklasse. Gegen Fujifilms X-T6 punktet sie mit Tempo und 8K-Raw-Video – zu einem höheren Preis.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[heise-Angebot: iX-Workshop: IT-Umgebungen mit Microsoft Defender XDR vor Angriffen schützen]]></title>
+        <id>http://heise.de/-11533410</id>
+        <updated>2026-12-03T10:00:00+01:00</updated>
+        <published>2026-12-03T10:00:00+01:00</published>
+        <link href="https://www.heise.de/news/iX-Workshop-IT-Umgebungen-mit-Microsoft-Defender-XDR-vor-Angriffen-schuetzen-11533410.html?seite=all"/>
+        <author>
+            <name>Ilona Krause</name>
+        </author>
+        
+        <summary type="html"><![CDATA[XDR ist ein unverzichtbarer Bestandteil moderner Sicherheitsstrategien ‒ Prävention, Erkennung und Abwehr von Cyberangriffen mit Microsoft Defender XDR.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/iX-Workshop-IT-Umgebungen-mit-Microsoft-Defender-XDR-vor-Angriffen-schuetzen-11533410.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/5/7/8/9/Cyberabwehr_Microsoft_Defender_XDR_ticker_1920x1080-7779b89f32020ec6.png" class="webfeedsFeaturedVisual" alt="iX-Workshop: Cyberabwehr mit Microsoft Defender XDR" /></a></p><p>XDR ist ein unverzichtbarer Bestandteil moderner Sicherheitsstrategien ‒ Prävention, Erkennung und Abwehr von Cyberangriffen mit Microsoft Defender XDR.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Synology stopft Lücken in Central Management System und Secure SignIn]]></title>
+        <id>http://heise.de/-11547178</id>
+        <updated>2026-12-03T09:38:00+01:00</updated>
+        <published>2026-12-03T09:38:00+01:00</published>
+        <link href="https://www.heise.de/news/Synology-stopft-Luecken-in-Central-Management-System-und-Secure-SignIn-11547178.html?seite=all"/>
+        <author>
+            <name>Dirk Knop</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Synology weist auf Updates hin, die teils kritische Sicherheitslücken in Central Management System und Secure SignIn Service schließen.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Synology-stopft-Luecken-in-Central-Management-System-und-Secure-SignIn-11547178.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/7/5/1/2025-05-27-Update-Button-Finger-2e130428f5338a5a.jpeg" class="webfeedsFeaturedVisual" alt="Ein Zeigefinger drückt auf einen Bildschirm mit der Aufschrift Update" /></a></p><p>Synology weist auf Updates hin, die teils kritische Sicherheitslücken in Central Management System und Secure SignIn Service schließen.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Bugfixes und eine Neuerung: Google verteilt Dezemberupdate für Pixel-Smartphones]]></title>
+        <id>http://heise.de/-11547193</id>
+        <updated>2026-12-03T09:26:00+01:00</updated>
+        <published>2026-12-03T09:26:00+01:00</published>
+        <link href="https://www.heise.de/news/Bugfixes-und-eine-Neuerung-Google-verteilt-Dezemberupdate-fuer-Pixel-Smartphones-11547193.html?seite=all"/>
+        <author>
+            <name>Andreas Floemer</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Google verteilt das Dezemberupdate für die Pixel-Reihe. Es enthält neben Bugfixes eine Sicherheitsfunktion, die auch auf weiteren Android-Geräten landen soll.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Bugfixes-und-eine-Neuerung-Google-verteilt-Dezemberupdate-fuer-Pixel-Smartphones-11547193.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/7/5/9/shutterstock_2742982523-e6ad0356a209dbe9.jpeg" class="webfeedsFeaturedVisual" alt="Ein Smartphone zeigt das Android 17-Logo auf dem Bildschirm" /></a></p><p>Google verteilt das Dezemberupdate für die Pixel-Reihe. Es enthält neben Bugfixes eine Sicherheitsfunktion, die auch auf weiteren Android-Geräten landen soll.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Gematik: „Fast eine Verdreifachung der Störungen innerhalb der letzten Jahre“]]></title>
+        <id>http://heise.de/-11546973</id>
+        <updated>2026-12-03T09:11:00+01:00</updated>
+        <published>2026-12-03T09:11:00+01:00</published>
+        <link href="https://www.heise.de/news/Aerztin-ueber-neue-ePA-Funktionen-Wir-brauchen-Testregionen-vor-Rollout-11546973.html?seite=all"/>
+        <author>
+            <name>Marie-Claire Koch</name>
+        </author>
+        
+        <summary type="html"><![CDATA[E-Rezept und ePA sind live, doch die Störungen haben sich fast verdreifacht. Wie sicher und stabil die TI wirklich ist und warum es mehr Tests braucht.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Aerztin-ueber-neue-ePA-Funktionen-Wir-brauchen-Testregionen-vor-Rollout-11546973.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/6/4/8/Screenshot_2026-12-03_at_01-45-32_Digitalisierungsgipfel_2026_Praxis_Punsch_und_Perspektiven_-_YouTube-9a3ec2c9f21203fb.png" class="webfeedsFeaturedVisual" alt="Anke Richter-Scheer (Stellvertretende Vorstandsvorsitzende der Kassenärztlichen Vereinigung Westfalen-Lippe), Dr. Philipp Stachwitz (Leiter des Stabsbereichs Digitalisierung bei dere Kassenärztlichen Bundesvereinigung), Dr. Florian Fuhrmann (Geschäftsführer der Gematik) und Dr. Peter Münster (Hausarzt und Vorsitzender des eHealth-Ausschusses)" /></a></p><p>E-Rezept und ePA sind live, doch die Störungen haben sich fast verdreifacht. Wie sicher und stabil die TI wirklich ist und warum es mehr Tests braucht.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Kampf gegen KI-Songflut: So wehren sich Spotify und Co.]]></title>
+        <id>http://heise.de/-11547133</id>
+        <updated>2026-12-03T09:02:00+01:00</updated>
+        <published>2026-12-03T09:02:00+01:00</published>
+        <link href="https://www.heise.de/news/Kampf-gegen-KI-Songflut-So-wehren-sich-Spotify-und-Co-11547133.html?seite=all"/>
+        <author>
+            <name>Julia Wäschenbach</name>
+        </author>
+        
+        <summary type="html"><![CDATA[KI-Songs fluten Spotify und Deezer. Die Streamingdienste versuchen, gegenzusteuern. Aber wie gut können sie künstlich generierte Musik erkennen? ]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Kampf-gegen-KI-Songflut-So-wehren-sich-Spotify-und-Co-11547133.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/7/2/8/shutterstock_1773091049-288020fdce08f9e0.jpeg" class="webfeedsFeaturedVisual" alt="Smartphone mit Musik-App in einer Hand" /></a></p><p>KI-Songs fluten Spotify und Deezer. Die Streamingdienste versuchen, gegenzusteuern. Aber wie gut können sie künstlich generierte Musik erkennen? </p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Pro & Contra: Sind Apples neue Geräte ein alter Hut?]]></title>
+        <id>http://heise.de/-11546278</id>
+        <updated>2026-12-03T09:00:00+01:00</updated>
+        <published>2026-12-03T09:00:00+01:00</published>
+        <link href="https://www.heise.de/meinung/Pro-Contra-Sind-Apples-neue-Geraete-ein-alter-Hut-11546278.html?seite=all"/>
+        <author>
+            <name>Inge Schwabe</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Steve Jobs hielt Touchscreens am Notebook für eine Zumutung. Jetzt bringt Apple sie doch, Jahre nach der Konkurrenz. Verschläft Apple nützliche Trends?]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/meinung/Pro-Contra-Sind-Apples-neue-Geraete-ein-alter-Hut-11546278.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/2/8/7/Pro_Contra_ims-jes_2000x1125-7792147ae305490f.jpeg" class="webfeedsFeaturedVisual" alt="Porträts einer Frau und eines Mannes nebeneinander" /></a></p><p>Steve Jobs hielt Touchscreens am Notebook für eine Zumutung. Jetzt bringt Apple sie doch, Jahre nach der Konkurrenz. Verschläft Apple nützliche Trends?</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[„GTA 6“: Die Spiele im Spiel]]></title>
+        <id>http://heise.de/-11547085</id>
+        <updated>2026-12-03T08:59:00+01:00</updated>
+        <published>2026-12-03T08:59:00+01:00</published>
+        <link href="https://www.heise.de/hintergrund/GTA-6-Die-Spiele-im-Spiel-11547085.html?seite=all"/>
+        <author>
+            <name>Michael Sonntag</name>
+        </author>
+        
+        <summary type="html"><![CDATA[In „GTA 6“ kann man sich vor den Fernseher hocken und Videospiele zocken. Wir testen die Spiele im Spiel und verraten, welche sich lohnen.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/hintergrund/GTA-6-Die-Spiele-im-Spiel-11547085.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/7/0/4/1Bild-29a84fdd3dd2f797.jpeg" class="webfeedsFeaturedVisual" alt="Zwei Männer sitzen auf einem Sofa und schauen nach vorne" /></a></p><p>In „GTA 6“ kann man sich vor den Fernseher hocken und Videospiele zocken. Wir testen die Spiele im Spiel und verraten, welche sich lohnen.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Rockstar-Gewerkschaft: Angst um Boni und Misstrauen gegenüber Organisatoren]]></title>
+        <id>http://heise.de/-11547117</id>
+        <updated>2026-12-03T08:34:00+01:00</updated>
+        <published>2026-12-03T08:34:00+01:00</published>
+        <link href="https://www.heise.de/news/Rockstar-Gewerkschaft-wurde-aus-Sorge-um-GTA-6-Boni-abgelehnt-11547117.html?seite=all"/>
+        <author>
+            <name>Daniel Herbig</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Rockstars britische Belegschaft will keine anerkannte Gewerkschaft. Laut Bloomberg fürchteten viele Angestellte um ihre Boni nach dem Erfolg von „GTA 6“.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Rockstar-Gewerkschaft-wurde-aus-Sorge-um-GTA-6-Boni-abgelehnt-11547117.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/7/2/0/Jason_and_Lucia_Beach_landscape-6ab7dd274daaf585.jpeg" class="webfeedsFeaturedVisual" alt="Ein Mann und eine Frau stehen am Strand." /></a></p><p>Rockstars britische Belegschaft will keine anerkannte Gewerkschaft. Laut Bloomberg fürchteten viele Angestellte um ihre Boni nach dem Erfolg von „GTA 6“.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Fahrzeugschein auf dem Smartphone: EU schafft europaweite Regeln]]></title>
+        <id>http://heise.de/-11547125</id>
+        <updated>2026-12-03T08:30:00+01:00</updated>
+        <published>2026-12-03T08:30:00+01:00</published>
+        <link href="https://www.heise.de/news/EU-einigt-sich-auf-digitalen-Fahrzeugschein-fuer-alle-Mitgliedstaaten-11547125.html?seite=all"/>
+        <author>
+            <name>dpa</name>
+        </author>
+        
+        <summary type="html"><![CDATA[EU-Unterhändler einigen sich auf digitale Zulassungsbescheinigungen, die EU-weit anerkannt werden müssen. Gebrauchtwagenbetrug soll so erschwert werden.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/EU-einigt-sich-auf-digitalen-Fahrzeugschein-fuer-alle-Mitgliedstaaten-11547125.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/7/2/4/12-26359920b7ba2046.jpeg" class="webfeedsFeaturedVisual" alt="Frau mit Smartphone in der Hand" /></a></p><p>EU-Unterhändler einigen sich auf digitale Zulassungsbescheinigungen, die EU-weit anerkannt werden müssen. Gebrauchtwagenbetrug soll so erschwert werden.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Damit die Python-IDE nicht mehr hakt: Typprüfer ty 1.0 ist da]]></title>
+        <id>http://heise.de/-11546813</id>
+        <updated>2026-12-03T08:00:00+01:00</updated>
+        <published>2026-12-03T08:00:00+01:00</published>
+        <link href="https://www.heise.de/news/Damit-die-Python-IDE-nicht-mehr-hakt-Typpruefer-ty-1-0-ist-da-11546813.html?seite=all"/>
+        <author>
+            <name>Kornelius Kindermann</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Der Python-Typprüfer ty von Astral geht in Version 1.0. OpenAI setzt ihn bereits als Standard ein und spart dabei fast drei Viertel des Spitzenspeichers.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Damit-die-Python-IDE-nicht-mehr-hakt-Typpruefer-ty-1-0-ist-da-11546813.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/5/6/8/Neovim_fu__r_Python-Entwickler_digi2tal-5ea27ea7fadbcc40.png" class="webfeedsFeaturedVisual" alt="Eine Schlange auf einem Notebook, dahinter stehen Code-Zeilen" /></a></p><p>Der Python-Typprüfer ty von Astral geht in Version 1.0. OpenAI setzt ihn bereits als Standard ein und spart dabei fast drei Viertel des Spitzenspeichers.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[heise-Angebot: Im neuen Outfit: Mac & i 1/2027 jetzt vorab im heise shop erhältlich]]></title>
+        <id>http://heise.de/-11539485</id>
+        <updated>2026-12-03T08:00:00+01:00</updated>
+        <published>2026-12-03T08:00:00+01:00</published>
+        <link href="https://www.heise.de/news/Im-neuen-Outfit-Mac-i-1-2027-jetzt-vorab-im-heise-shop-erhaeltlich-11539485.html?seite=all"/>
+        <author>
+            <name>Sebastian Trepesch</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Jede Menge Hardware-Tests und viele Tipps liefert Mac & i mit dem Heft 1/2027 – im aufgeräumten neuen Look. ]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Im-neuen-Outfit-Mac-i-1-2027-jetzt-vorab-im-heise-shop-erhaeltlich-11539485.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/8/8/6/1/macandi-titel-1-2027-53e081651bba4586.jpeg" class="webfeedsFeaturedVisual" alt="Neues Cover der Mac &amp; i" /></a></p><p>Jede Menge Hardware-Tests und viele Tipps liefert Mac & i mit dem Heft 1/2027 – im aufgeräumten neuen Look. </p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[15,6 Millionen Tonnen Altbatterien – wo bleiben sie?]]></title>
+        <id>http://heise.de/-11547075</id>
+        <updated>2026-12-03T07:26:00+01:00</updated>
+        <published>2026-12-03T07:26:00+01:00</published>
+        <link href="https://www.heise.de/news/Wo-sind-Millionen-Tonnen-Batterien-UN-sehen-Risiken-und-Potenzial-11547075.html?seite=all"/>
+        <author>
+            <name>dpa</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Weltweit fielen 2024 rund 15,6 Millionen Tonnen Altbatterien an, doch nur ein Teil wurde nachweislich korrekt entsorgt. Der Verbleib des Rests ist unklar.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Wo-sind-Millionen-Tonnen-Batterien-UN-sehen-Risiken-und-Potenzial-11547075.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/6/9/9/shutterstock_2514790381-5c79e779c5ac1c08.jpeg" class="webfeedsFeaturedVisual" alt="Eine Hand legt eine Batterie in eine kleine grüne Tonne" /></a></p><p>Weltweit fielen 2024 rund 15,6 Millionen Tonnen Altbatterien an, doch nur ein Teil wurde nachweislich korrekt entsorgt. Der Verbleib des Rests ist unklar.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[ESA veröffentlicht 400 Terabyte Daten von Weltraumteleskop Gaia]]></title>
+        <id>http://heise.de/-11546917</id>
+        <updated>2026-12-03T07:07:00+01:00</updated>
+        <published>2026-12-03T07:07:00+01:00</published>
+        <link href="https://www.heise.de/news/ESA-veroeffentlicht-400-Terabyte-Daten-von-Weltraumteleskop-Gaia-11546917.html?seite=all"/>
+        <author>
+            <name>Werner Pluta</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Die ESA hat neue Daten von Gaia veröffentlicht. Sie umfassen etwa die Hälfte der Beobachtungen des Weltraumteleskops, darunter Exoplaneten und Schwarze Löcher.
+]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/ESA-veroeffentlicht-400-Terabyte-Daten-von-Weltraumteleskop-Gaia-11546917.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/6/2/0/000-399ebc1467d7dc49.jpeg" class="webfeedsFeaturedVisual" alt="Die Milchstraße in Farbe, montiert aus Bildern von Gaia" /></a></p><p>Die ESA hat neue Daten von Gaia veröffentlicht. Sie umfassen etwa die Hälfte der Beobachtungen des Weltraumteleskops, darunter Exoplaneten und Schwarze Löcher.
+</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Dobrindt sieht „Schattenfront“ mitten durch Deutschland und Europa]]></title>
+        <id>http://heise.de/-11547067</id>
+        <updated>2026-12-03T07:01:00+01:00</updated>
+        <published>2026-12-03T07:01:00+01:00</published>
+        <link href="https://www.heise.de/news/Dobrindt-Staatliche-Akteure-hinter-Angriffen-auf-Supermaerkte-moeglich-11547067.html?seite=all"/>
+        <author>
+            <name>dpa</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Angriffe auf Kühlanlagen trafen Supermärkte europaweit. Dobrindt ordnet sie in die Bedrohungslage ein – und warnt vor einer neuen Dimension.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Dobrindt-Staatliche-Akteure-hinter-Angriffen-auf-Supermaerkte-moeglich-11547067.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/6/9/5/shutterstock_2796327489-adb60a49158614de.jpeg" class="webfeedsFeaturedVisual" alt="Blick in den Gang eines Supermarkts mit Kühlregalen und einem Werbeaufsteller" /></a></p><p>Angriffe auf Kühlanlagen trafen Supermärkte europaweit. Dobrindt ordnet sie in die Bedrohungslage ein – und warnt vor einer neuen Dimension.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Donnerstag: Nvidia-Blamage im US-Parlament, Googles neue Echtzeit-Audiomodelle]]></title>
+        <id>http://heise.de/-11547057</id>
+        <updated>2026-12-03T06:15:00+01:00</updated>
+        <published>2026-12-03T06:15:00+01:00</published>
+        <link href="https://www.heise.de/news/Donnerstag-Nvidia-Blamage-im-US-Parlament-Googles-neue-Echtzeit-Audiomodelle-11547057.html?seite=all"/>
+        <author>
+            <name>Frank Schräer</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Jensen Huang ohne Antworten + Gemini 4 Live antwortet schneller + Deezer ändert Musikstreaming-Tantiemensystem + Nudifier-Verbot ohne Kontrolle + #heiseshow]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Donnerstag-Nvidia-Blamage-im-US-Parlament-Googles-neue-Echtzeit-Audiomodelle-11547057.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/6/9/0/thursday-93ea5ad4303adf9e.jpeg" class="webfeedsFeaturedVisual" alt="NVIDIA-CEO Jensen Huang auf der NVIDIA GTC in Berlin; Donnerstag: Huang-Kongressaussage, KI-Gesprächsverbesserung, Deezer-Tantiemensystem, Nudifier-Verbot &amp; #heiseshow" /></a></p><p>Jensen Huang ohne Antworten + Gemini 4 Live antwortet schneller + Deezer ändert Musikstreaming-Tantiemensystem + Nudifier-Verbot ohne Kontrolle + #heiseshow</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[#heiseshow: KI knackt Verschlüsselung, ePA-Kritik, Agenten im Betriebssystem]]></title>
+        <id>http://heise.de/-11546719</id>
+        <updated>2026-12-03T06:11:00+01:00</updated>
+        <published>2026-12-03T06:11:00+01:00</published>
+        <link href="https://www.heise.de/news/heiseshow-KI-knackt-Verschluesselung-ePA-Kritik-Agenten-im-Betriebssystem-11546719.html?seite=all"/>
+        <author>
+            <name>Malte Kirchner</name>
+        </author>
+        
+        <summary type="html"><![CDATA[In der #heiseshow: KI knackt Post-Quantenverschlüsselung auf dem Papier, der Ex-Datenschutzbeauftragte kritisiert die ePA und Signal schützt vor KI-Screenshots.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/heiseshow-KI-knackt-Verschluesselung-ePA-Kritik-Agenten-im-Betriebssystem-11546719.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/5/2/1/hs_thumb_26kw49_2-4db0ebb013970e8b.jpeg" class="webfeedsFeaturedVisual" alt="Drei Personen stehen vor einem Hintergrund mit Text" /></a></p><p>In der #heiseshow: KI knackt Post-Quantenverschlüsselung auf dem Papier, der Ex-Datenschutzbeauftragte kritisiert die ePA und Signal schützt vor KI-Screenshots.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Musiktantiemen anders: Deezer will Rechteinhaber in einem Jahr überzeugt haben]]></title>
+        <id>http://heise.de/-11547025</id>
+        <updated>2026-12-03T05:31:00+01:00</updated>
+        <published>2026-12-03T05:31:00+01:00</published>
+        <link href="https://www.heise.de/news/Musikstreaming-Deezer-will-Tantiemen-Ende-2027-fairer-verteilen-11547025.html?seite=all"/>
+        <author>
+            <name>Daniel AJ Sokolov</name>
+        </author>
+        
+        <summary type="html"><![CDATA[10 Jahre leistet Deezer Überzeugungsarbeit. Tantiemen sollen hörerbezogen und damit betrugsfest verteilt werden. Bald machen die Label mit, glaubt Deezer.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Musikstreaming-Deezer-will-Tantiemen-Ende-2027-fairer-verteilen-11547025.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/6/7/4/Bass_Verstaerker_Musik-60b9628b79783c70.jpeg" class="webfeedsFeaturedVisual" alt="Regler eines Musikverstärkers, darüber Aufschrift &quot;Bass / Defeat&quot;" /></a></p><p>10 Jahre leistet Deezer Überzeugungsarbeit. Tantiemen sollen hörerbezogen und damit betrugsfest verteilt werden. Bald machen die Label mit, glaubt Deezer.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Google verkürzt Reaktionszeit der KI-Sprachausgabe deutlich mit Gemini 4 Live]]></title>
+        <id>http://heise.de/-11547039</id>
+        <updated>2026-12-03T05:02:00+01:00</updated>
+        <published>2026-12-03T05:02:00+01:00</published>
+        <link href="https://www.heise.de/news/Google-verkuerzt-Reaktionszeit-der-KI-Sprachausgabe-deutlich-mit-Gemini-4-Live-11547039.html?seite=all"/>
+        <author>
+            <name>Frank Schräer</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Die neuen Echtzeit-Audiomodelle Gemini 4 Live und Gemini 4 Live Translate sollen nicht nur schneller antworten, sondern auch natürlichere Sprachausgabe bieten.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Google-verkuerzt-Reaktionszeit-der-KI-Sprachausgabe-deutlich-mit-Gemini-4-Live-11547039.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/6/8/1/shutterstock_2536325833-0241fdeefbbf10b2.jpeg" class="webfeedsFeaturedVisual" alt="Mann spricht im Halbdunkel mit Sprachassistent auf Smartphone. Im Hintergrund ein Laptop." /></a></p><p>Die neuen Echtzeit-Audiomodelle Gemini 4 Live und Gemini 4 Live Translate sollen nicht nur schneller antworten, sondern auch natürlichere Sprachausgabe bieten.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[US-Kongress stellt Nvidia-Chef Huang bloß]]></title>
+        <id>http://heise.de/-11546977</id>
+        <updated>2026-12-02T21:54:00+01:00</updated>
+        <published>2026-12-02T21:54:00+01:00</published>
+        <link href="https://www.heise.de/news/US-Kongress-stellt-Nvidia-Chef-Huang-bloss-11546977.html?seite=all"/>
+        <author>
+            <name>Daniel AJ Sokolov</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Im Kongress hat Huang einfache Fragen zu Megaspeed und seiner Security Clearance nicht beantwortet – und die Verantwortung auf den Chefjustiziar geschoben.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/US-Kongress-stellt-Nvidia-Chef-Huang-bloss-11546977.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/6/5/0/shutterstock_2470895321_ausschnitt-21d7171e188fe714.jpeg" class="webfeedsFeaturedVisual" alt="Auf den Kopf gestelltes Bild Jensen Huangs in Lederjacke mit Mikrofon" /></a></p><p>Im Kongress hat Huang einfache Fragen zu Megaspeed und seiner Security Clearance nicht beantwortet – und die Verantwortung auf den Chefjustiziar geschoben.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Nudifier-Verbot startet – Kontrolle in vielen EU-Staaten fehlt]]></title>
+        <id>http://heise.de/-11546809</id>
+        <updated>2026-12-02T20:38:00+01:00</updated>
+        <published>2026-12-02T20:38:00+01:00</published>
+        <link href="https://www.heise.de/news/EU-Verbot-von-KI-Nacktbild-Apps-greift-nur-lueckenhaft-11546809.html?seite=all"/>
+        <author>
+            <name>Stefan Krempl</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Apps zum digitalen Entkleiden sind nun EU-weit untersagt. Trotz hoher Strafandrohungen mangelt es vielen Mitgliedstaaten noch an Kontrollinstanzen.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/EU-Verbot-von-KI-Nacktbild-Apps-greift-nur-lueckenhaft-11546809.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/5/6/6/shutterstock_2320828871-a4479800d131f924.jpeg" class="webfeedsFeaturedVisual" alt="Eine Waage auf einem Laptop" /></a></p><p>Apps zum digitalen Entkleiden sind nun EU-weit untersagt. Trotz hoher Strafandrohungen mangelt es vielen Mitgliedstaaten noch an Kontrollinstanzen.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Top 10: Das beste Gaming-Headset im Test – Wireless & Bluetooth für PC & PS5]]></title>
+        <id>http://heise.de/-11546631</id>
+        <updated>2026-12-02T20:00:00+01:00</updated>
+        <published>2026-12-02T20:00:00+01:00</published>
+        <link href="https://www.heise.de/bestenlisten/testsieger/top-10-das-beste-gaming-headset-im-test-wireless-und-bluetooth-fuer-pc-und-ps5/fxcd43c?seite=all"/>
+        <summary type="html"><![CDATA[Ein gutes Gaming-Headset sollte die Spielsession bereichern, egal ob bei kompetitiven Shootern oder immersiven Rollenspielen. Wir zeigen die besten Modelle.]]></summary>
+        <content type="html"><![CDATA[<p>Ein gutes Gaming-Headset sollte die Spielsession bereichern, egal ob bei kompetitiven Shootern oder immersiven Rollenspielen. Wir zeigen die besten Modelle.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Amazon Ergo: MoE-Modell mit 1 Million Tokens Kontext und offenen Gewichten]]></title>
+        <id>http://heise.de/-11536078</id>
+        <updated>2026-12-02T18:57:00+01:00</updated>
+        <published>2026-12-02T18:57:00+01:00</published>
+        <link href="https://www.heise.de/news/Amazon-Ergo-Open-Weights-Modell-mit-1-1-Billionen-Parametern-11536078.html?seite=all"/>
+        <author>
+            <name>Carolin Riethmüller</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Amazons Ergo ist ein Open-Weights-Modell für Software und Agenten. Beim Betrieb über Amazons Cloud-Infrastrucktur Bedrock bietet AWS Zero Data Retention an.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Amazon-Ergo-Open-Weights-Modell-mit-1-1-Billionen-Parametern-11536078.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/7/1/3/9/shutterstock_1077977219-e4cd1be2be49978a.jpeg" class="webfeedsFeaturedVisual" alt="Amazon_logo auf Hauswand" /></a></p><p>Amazons Ergo ist ein Open-Weights-Modell für Software und Agenten. Beim Betrieb über Amazons Cloud-Infrastrucktur Bedrock bietet AWS Zero Data Retention an.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[CSA-Verordnung: Leak enthüllt Pläne des EU-Rats vor Trilog]]></title>
+        <id>http://heise.de/-11546831</id>
+        <updated>2026-12-02T18:19:00+01:00</updated>
+        <published>2026-12-02T18:19:00+01:00</published>
+        <link href="https://www.heise.de/news/Chatkontrolle-EU-Ratspraesidentschaft-will-Massenueberwachung-noch-ausweiten-11546831.html?seite=all"/>
+        <author>
+            <name>Stefan Krempl</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Kurz vor dem entscheidenden Trilog will der EU-Rat sein Mandat festzurren. Ein Leak zeigt Brisantes. Aktivisten fordern Widerstand von Justizministerin Hubig.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Chatkontrolle-EU-Ratspraesidentschaft-will-Massenueberwachung-noch-ausweiten-11546831.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/5/7/7/shutterstock_637827229-be956a51d41a7b9d.jpeg" class="webfeedsFeaturedVisual" alt="Die Europaflagge mit überlagertem digitalem Binärcode" /></a></p><p>Kurz vor dem entscheidenden Trilog will der EU-Rat sein Mandat festzurren. Ein Leak zeigt Brisantes. Aktivisten fordern Widerstand von Justizministerin Hubig.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Philips siegt vor Gericht: Anker-Ladegeräte aus dem Handel]]></title>
+        <id>http://heise.de/-11546791</id>
+        <updated>2026-12-02T17:54:00+01:00</updated>
+        <published>2026-12-02T17:54:00+01:00</published>
+        <link href="https://www.heise.de/news/Patentstreit-Anker-darf-diverse-kabellose-Ladegeraete-nicht-mehr-verkaufen-11546791.html?seite=all"/>
+        <author>
+            <name>Malte Kirchner</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Ein Patentgericht verbietet Anker den Verkauf mehrerer kabelloser Ladegeräte in acht Ländern, darunter auch Deutschland.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Patentstreit-Anker-darf-diverse-kabellose-Ladegeraete-nicht-mehr-verkaufen-11546791.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/5/5/7/shutterstock_1750298189_ausschnitt-7b773576625d01d3.jpeg" class="webfeedsFeaturedVisual" alt="Ein Smartphone lädt kabellos auf einer Ladestation auf einem Holz Tisch." /></a></p><p>Ein Patentgericht verbietet Anker den Verkauf mehrerer kabelloser Ladegeräte in acht Ländern, darunter auch Deutschland.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Krypto-kalypse abgewendet – aber Business as usual gibt es nicht mehr]]></title>
+        <id>http://heise.de/-11546731</id>
+        <updated>2026-12-02T17:20:00+01:00</updated>
+        <published>2026-12-02T17:20:00+01:00</published>
+        <link href="https://www.heise.de/meinung/Krypto-kalypse-abgewendet-aber-Business-as-usual-gibt-es-nicht-mehr-11546731.html?seite=all"/>
+        <author>
+            <name>Dr. Sabrina Patsch</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Erst entfachte ein Gerücht die Angst vor dem Ende der Cybersicherheit, dann folgte: nichts. Trotzdem können wir uns nicht zurücklehnen, meint Sabrina Patsch.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/meinung/Krypto-kalypse-abgewendet-aber-Business-as-usual-gibt-es-nicht-mehr-11546731.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/5/2/7/aufmacher__1_-336d778590305404.png" class="webfeedsFeaturedVisual" alt="Businessman tippend am Laptop, darüber ein Sicherheitsschloss und Sicherheitssymbole." /></a></p><p>Erst entfachte ein Gerücht die Angst vor dem Ende der Cybersicherheit, dann folgte: nichts. Trotzdem können wir uns nicht zurücklehnen, meint Sabrina Patsch.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Intel bestätigt: Core Ultra 4000 „erscheint bald“]]></title>
+        <id>http://heise.de/-11546673</id>
+        <updated>2026-12-02T16:59:00+01:00</updated>
+        <published>2026-12-02T16:59:00+01:00</published>
+        <link href="https://www.heise.de/news/Intel-bestaetigt-Core-Ultra-4000-erscheint-bald-11546673.html?seite=all"/>
+        <author>
+            <name>Mark Mantel</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Am 5. Januar zeigt Intel einen Livestream. Schon jetzt bestätigt der Hersteller, dass Nova-Lake-Prozessoren „bald“ erscheinen.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Intel-bestaetigt-Core-Ultra-4000-erscheint-bald-11546673.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/4/9/8/DSC01275-e6b53b103eeace22.jpeg" class="webfeedsFeaturedVisual" alt="Ein Intel Core Ultra 9 285K Prozessor in einem Sockel auf einer Hauptplatine." /></a></p><p>Am 5. Januar zeigt Intel einen Livestream. Schon jetzt bestätigt der Hersteller, dass Nova-Lake-Prozessoren „bald“ erscheinen.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Signature 27: Motorolas günstigere Variante kommt mit deutlich kleinerem Akku]]></title>
+        <id>http://heise.de/-11546515</id>
+        <updated>2026-12-02T16:33:00+01:00</updated>
+        <published>2026-12-02T16:33:00+01:00</published>
+        <link href="https://www.heise.de/news/Signature-27-Motorolas-guenstigere-Variante-kommt-mit-deutlich-kleinerem-Akku-11546515.html?seite=all"/>
+        <author>
+            <name>Andreas Floemer</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Motorola bringt morgen das Signature 27 nach Deutschland. Das Modell gibt es optional auch als günstigere Variante mit kleinerem Akku und weniger Speicher.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Signature-27-Motorolas-guenstigere-Variante-kommt-mit-deutlich-kleinerem-Akku-11546515.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/4/1/9/motorola-singature-27_1-9196cc754d8cb9fe-d49504b69cb20683.jpeg" class="webfeedsFeaturedVisual" alt="Eine Hand hält ein Smartphone mit mehreren Kameramodulen auf der Rückseite." /></a></p><p>Motorola bringt morgen das Signature 27 nach Deutschland. Das Modell gibt es optional auch als günstigere Variante mit kleinerem Akku und weniger Speicher.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[OLED-Monitore: Neue Displays im Jahr 2027]]></title>
+        <id>http://heise.de/-11546519</id>
+        <updated>2026-12-02T16:13:00+01:00</updated>
+        <published>2026-12-02T16:13:00+01:00</published>
+        <link href="https://www.heise.de/news/OLED-Monitore-Neue-Displays-im-Jahr-2027-11546519.html?seite=all"/>
+        <author>
+            <name>Mark Mantel</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Samsung Display bringt 2027 mehr QD-OLED-Panels mit RGB-Layout. Zudem drängt TCL aus China mit gedruckten OLEDs auf den Monitormarkt.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/OLED-Monitore-Neue-Displays-im-Jahr-2027-11546519.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/4/2/1/d30953130d11d5e31b1851d926599e7caf74999bb3bb8eb0db53a674540fb6e0-ade11079e2c85048-0d10546c64cf23fa.jpeg" class="webfeedsFeaturedVisual" alt="Zwei Computermonitore mit Landschaftsmotiven auf dem Display stehen auf einer blauen Fläche" /></a></p><p>Samsung Display bringt 2027 mehr QD-OLED-Panels mit RGB-Layout. Zudem drängt TCL aus China mit gedruckten OLEDs auf den Monitormarkt.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Umtauschfrist für Führerscheine, Batteriepass, Euro 7: Diese Fristen gelten 2027]]></title>
+        <id>http://heise.de/-11546398</id>
+        <updated>2026-12-02T16:07:00+01:00</updated>
+        <published>2026-12-02T16:07:00+01:00</published>
+        <link href="https://www.heise.de/news/HU-Plakette-Fuehrerschein-Euro-7-Das-aendert-sich-2027-fuer-Autofahrer-11546398.html?seite=all"/>
+        <author>
+            <name>Florian Pillau</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Umtauschfrist für Führerscheine, Batteriepass für neue Akkus, Euro 7 für alle Neuwagen: 2027 bringt Autofahrern gleich mehrere Stichtage.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/HU-Plakette-Fuehrerschein-Euro-7-Das-aendert-sich-2027-fuer-Autofahrer-11546398.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/3/5/9/alfa-romeo-cuorerosso_t-f58551b22539df70.jpeg" class="webfeedsFeaturedVisual" alt="alfa-romeo-cuorerosso" /></a></p><p>Umtauschfrist für Führerscheine, Batteriepass für neue Akkus, Euro 7 für alle Neuwagen: 2027 bringt Autofahrern gleich mehrere Stichtage.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Saugroboter Ecovacs T90S Pro Omni im Test: fährt leise, redet viel]]></title>
+        <id>http://heise.de/-11546583</id>
+        <updated>2026-12-02T16:01:00+01:00</updated>
+        <published>2026-12-02T16:01:00+01:00</published>
+        <link href="https://www.heise.de/bestenlisten/testbericht/saugroboter-ecovacs-t90s-pro-omni-im-test-faehrt-leise-redet-viel/g25tbsw?seite=all"/>
+        <summary type="html"><![CDATA[Der Ecovacs T90S Pro Omni wischt mit Walze und lädt während der Walzenwäsche schnell nach. Ob er auch beim Rest überzeugt, zeigt unser Test.]]></summary>
+        <content type="html"><![CDATA[<p>Der Ecovacs T90S Pro Omni wischt mit Walze und lädt während der Walzenwäsche schnell nach. Ob er auch beim Rest überzeugt, zeigt unser Test.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[ChatGPT: Persönliche KI-Agenten starten in Deutschland]]></title>
+        <id>http://heise.de/-11545939</id>
+        <updated>2026-12-02T15:57:00+01:00</updated>
+        <published>2026-12-02T15:57:00+01:00</published>
+        <link href="https://www.heise.de/news/ChatGPT-Persoenliche-KI-Agenten-starten-in-Deutschland-11545939.html?seite=all"/>
+        <author>
+            <name>Tomislav  Bezmalinović</name>
+        </author>
+        
+        <summary type="html"><![CDATA[OpenAI bringt seine persönlichen KI-Agenten nach Europa. Anders als ChatGPT sollen sie längerfristig Aufgaben verfolgen und proaktiv handeln.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/ChatGPT-Persoenliche-KI-Agenten-starten-in-Deutschland-11545939.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/1/3/0/OpenAI-Dots-877e2c10b2b5a8ad.png" class="webfeedsFeaturedVisual" alt="Vier bunte, plüschartige dot-Figuren unter dem leuchtenden dots-Schriftzug auf schwarzem Hintergrund." /></a></p><p>OpenAI bringt seine persönlichen KI-Agenten nach Europa. Anders als ChatGPT sollen sie längerfristig Aufgaben verfolgen und proaktiv handeln.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Verpackungsverordnung: EU entbindet kleine Versandhändler von Vertreter-Pflicht]]></title>
+        <id>http://heise.de/-11546477</id>
+        <updated>2026-12-02T15:10:00+01:00</updated>
+        <published>2026-12-02T15:10:00+01:00</published>
+        <link href="https://www.heise.de/news/Verpackungsverordnung-EU-entbindet-kleine-Versandhaendler-von-Vertreter-Pflicht-11546477.html?seite=all"/>
+        <author>
+            <name>Falk Steiner</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Die Verhandler von Europäischem Parlament und Rat haben sich auf eine Änderung am Verpackungsregime geeinigt. Vor allem kleine Händler profitieren. ]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Verpackungsverordnung-EU-entbindet-kleine-Versandhaendler-von-Vertreter-Pflicht-11546477.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/3/9/9/shutterstock_1439041760-48e353672025bf50.jpeg" class="webfeedsFeaturedVisual" alt="Blick in eine große Paket-Verteilhalle mit Förderbändern und Sortieranlagen." /></a></p><p>Die Verhandler von Europäischem Parlament und Rat haben sich auf eine Änderung am Verpackungsregime geeinigt. Vor allem kleine Händler profitieren. </p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Steam Frame wird schärfer: Valve verbessert das PC-VR-Streaming]]></title>
+        <id>http://heise.de/-11546423</id>
+        <updated>2026-12-02T15:09:00+01:00</updated>
+        <published>2026-12-02T15:09:00+01:00</published>
+        <link href="https://www.heise.de/news/Steam-Frame-Valve-optimiert-Bildqualitaet-und-Streaming-Technik-der-VR-Brille-11546423.html?seite=all"/>
+        <author>
+            <name>Josef Erl</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Valve verbessert das kabellose PC-VR und ergänzt Mixed-Reality-Funktionen. Auch Headsets anderer Hersteller profitieren.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Steam-Frame-Valve-optimiert-Bildqualitaet-und-Streaming-Technik-der-VR-Brille-11546423.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/3/7/2/Valve-Steam-Frame-Nutzer-fe8f720174743486-0406f54df34b038d.jpeg" class="webfeedsFeaturedVisual" alt="Ein Mann trägt Valves VR-Brille Steam Frame mit schwarzem Gehäuse und kompaktem Kopfband." /></a></p><p>Valve verbessert das kabellose PC-VR und ergänzt Mixed-Reality-Funktionen. Auch Headsets anderer Hersteller profitieren.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[„Thief: The Dark Project“: Urvater von „BioShock“ und „Dishonored“ kehrt zurück]]></title>
+        <id>http://heise.de/-11544464</id>
+        <updated>2026-12-02T15:00:00+01:00</updated>
+        <published>2026-12-02T15:00:00+01:00</published>
+        <link href="https://www.heise.de/tests/Thief-The-Dark-Project-Urvater-von-BioShock-und-Dishonored-kehrt-zurueck-11544464.html?seite=all"/>
+        <author>
+            <name>Michael Sonntag</name>
+        </author>
+        
+        <summary type="html"><![CDATA[„Thief: The Dark Project Remastered“ bringt den Stealth-Klassiker in B zurück – mit all seinen Stärken, aber auch mit all seinen Schwächen.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/tests/Thief-The-Dark-Project-Urvater-von-BioShock-und-Dishonored-kehrt-zurueck-11544464.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/1/3/9/2/ss_fadb7495cbc2ab667cf14a7476bbc0d8dbbe47c5.1920x1080-32ed5fda7de67057.jpeg" class="webfeedsFeaturedVisual" alt="Screenshot aus Thief The Dark Project Remastered" /></a></p><p>„Thief: The Dark Project Remastered“ bringt den Stealth-Klassiker in B zurück – mit all seinen Stärken, aber auch mit all seinen Schwächen.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[KI-Update kompakt: Kryptografie, Kanada, Siri AI, europäische KI-Chips]]></title>
+        <id>http://heise.de/-11544608</id>
+        <updated>2026-12-02T15:00:00+01:00</updated>
+        <published>2026-12-02T15:00:00+01:00</published>
+        <link href="https://www.heise.de/news/KI-Update-kompakt-Kryptografie-Kanada-Siri-AI-europaeische-KI-Chips-11544608.html?seite=all"/>
+        <author>
+            <name>Isabel Grünewald</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Das „KI-Update“ liefert dreimal pro Woche eine Zusammenfassung der wichtigsten KI-Entwicklungen. ]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/KI-Update-kompakt-Kryptografie-Kanada-Siri-AI-europaeische-KI-Chips-11544608.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/1/4/6/3/heise_Podcasts_KIUpdate_ho_16_9-e43012251deae576.jpeg" class="webfeedsFeaturedVisual" alt="Logo von heise online mit dem Schriftzug KI Update." /></a></p><p>Das „KI-Update“ liefert dreimal pro Woche eine Zusammenfassung der wichtigsten KI-Entwicklungen. </p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Kestra 2.1: Erst das Okay, dann das automatische Deployment]]></title>
+        <id>http://heise.de/-11546073</id>
+        <updated>2026-12-02T14:53:00+01:00</updated>
+        <published>2026-12-02T14:53:00+01:00</published>
+        <link href="https://www.heise.de/news/Kestra-2-1-Datenpipelines-automatisieren-und-per-KI-Agent-steuern-11546073.html?seite=all"/>
+        <author>
+            <name>Moritz Förster</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Die Open-Source-Plattform Kestra integriert in Version 2.1 MCP-Support für KI-Clients, Approval-Tasks und Checkpoints für Skripte.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Kestra-2-1-Datenpipelines-automatisieren-und-per-KI-Agent-steuern-11546073.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/1/9/8/kestra-59afcd6ce8d3aeef.png" class="webfeedsFeaturedVisual" alt="Ein App-Symbol mit quadratischen Kacheln in einer Pfeilformation und einem Kreis darunter" /></a></p><p>Die Open-Source-Plattform Kestra integriert in Version 2.1 MCP-Support für KI-Clients, Approval-Tasks und Checkpoints für Skripte.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Tesla versechsfacht Zulassungen in Frankreich knapp, E-Autos bei 47 Prozent]]></title>
+        <id>http://heise.de/-11546015</id>
+        <updated>2026-12-02T14:46:00+01:00</updated>
+        <published>2026-12-02T14:46:00+01:00</published>
+        <link href="https://www.heise.de/news/Tesla-versechsfacht-Zulassungen-in-Frankreich-knapp-E-Autos-bei-47-Prozent-11546015.html?seite=all"/>
+        <author>
+            <name>Florian Pillau</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Das Tesla Model Y war im November das meistzugelassene Auto Frankreichs. Elektroautos überholten im Monatsvergleich erstmals die Hybride.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Tesla-versechsfacht-Zulassungen-in-Frankreich-knapp-E-Autos-bei-47-Prozent-11546015.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/1/6/8/Tesla_Model_Y_das_aktuell_meistverkaufte_Auto_der_Welt_2-e254979fb396ee70.jpeg" class="webfeedsFeaturedVisual" alt="Tesla Model Y" /></a></p><p>Das Tesla Model Y war im November das meistzugelassene Auto Frankreichs. Elektroautos überholten im Monatsvergleich erstmals die Hybride.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Banana Pi BPI-M2C: Einplatinenrechner mit integriertem 5G-Modem]]></title>
+        <id>http://heise.de/-11546318</id>
+        <updated>2026-12-02T14:38:00+01:00</updated>
+        <published>2026-12-02T14:38:00+01:00</published>
+        <link href="https://www.heise.de/news/Banana-Pi-BPI-M2C-Einplatinenrechner-mit-integriertem-5G-Modem-11546318.html?seite=all"/>
+        <author>
+            <name>Daniel Schwabe</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Banana Pi stellt einen neuen Einplatinenrechner mit acht ARM-Kernen, integriertem 5G-Modem und KI-Beschleuniger vor.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Banana-Pi-BPI-M2C-Einplatinenrechner-mit-integriertem-5G-Modem-11546318.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/3/1/9/BPI-M2C-02b112d1fe3bc3a5.png" class="webfeedsFeaturedVisual" alt="Ein Einplatinencomputer mit mehreren USB-Anschlüssen, Ethernet-Port, HDMI-Ausgang, USB-C-Anschluss, Audio-Klinkenbuchse und einer seitlichen GPIO-Pinleiste auf einer schwarzen Platine vor hellem Hintergrund." /></a></p><p>Banana Pi stellt einen neuen Einplatinenrechner mit acht ARM-Kernen, integriertem 5G-Modem und KI-Beschleuniger vor.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[Thales Alenia Space und Cisco planen Rechenzentren im All]]></title>
+        <id>http://heise.de/-11546263</id>
+        <updated>2026-12-02T14:13:00+01:00</updated>
+        <published>2026-12-02T14:13:00+01:00</published>
+        <link href="https://www.heise.de/news/Thales-Alenia-Space-und-Cisco-planen-Rechenzentren-im-All-11546263.html?seite=all"/>
+        <author>
+            <name>Werner Pluta</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Europa soll beim Space Computing nicht zurückbleiben. Bis Anfang der 2030er Jahre wollen Thales Alenia Space und Cisco europäische Rechenzentren im All bauen.
+]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/Thales-Alenia-Space-und-Cisco-planen-Rechenzentren-im-All-11546263.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/2/9/4/hp-eb517db6da4065bb.jpeg" class="webfeedsFeaturedVisual" alt="Künstlerische Darstellung von Rechenzentren im All" /></a></p><p>Europa soll beim Space Computing nicht zurückbleiben. Bis Anfang der 2030er Jahre wollen Thales Alenia Space und Cisco europäische Rechenzentren im All bauen.
+</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[BSI: 60 Prozent der On-Premises-Exchange-Server in Deutschland unsicher]]></title>
+        <id>http://heise.de/-11546209</id>
+        <updated>2026-12-02T14:02:00+01:00</updated>
+        <published>2026-12-02T14:02:00+01:00</published>
+        <link href="https://www.heise.de/news/BSI-60-Prozent-der-On-Premises-Exchange-Server-in-Deutschland-unsicher-11546209.html?seite=all"/>
+        <author>
+            <name>Dirk Knop</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Laut dem BSI laufen 60 Prozent der selbst gehosteten Exchange-Server mit Versionen, die keine Sicherheitsupdates mehr erhalten.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/BSI-60-Prozent-der-On-Premises-Exchange-Server-in-Deutschland-unsicher-11546209.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/2/6/6/shutterstock_2602293623-21846d4f46c972bc.jpeg" class="webfeedsFeaturedVisual" alt="Ein Finger berührt ein digitales Display mit einem Warnsymbol." /></a></p><p>Laut dem BSI laufen 60 Prozent der selbst gehosteten Exchange-Server mit Versionen, die keine Sicherheitsupdates mehr erhalten.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[heise-Angebot: iX-Workshop: Multiagentensysteme entwickeln und in eigene Software integrieren]]></title>
+        <id>http://heise.de/-11533404</id>
+        <updated>2026-12-02T14:00:00+01:00</updated>
+        <published>2026-12-02T14:00:00+01:00</published>
+        <link href="https://www.heise.de/news/iX-Workshop-Multiagentensysteme-entwickeln-und-in-eigene-Software-integrieren-11533404.html?seite=all"/>
+        <author>
+            <name>Ilona Krause</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Üben Sie direkt am Code, wie Sie aus spezialisierten KI-Agenten ein eigenes Multiagentensystem aufbauen, das komplexe Aufgaben automatisiert erledigen kann.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/iX-Workshop-Multiagentensysteme-entwickeln-und-in-eigene-Software-integrieren-11533404.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/5/7/8/6/Multiagentensysteme-entwickeln_ticker_1920x1080-d98dcdf4c350bb7c.png" class="webfeedsFeaturedVisual" alt="stilisierte Roboter sieben Mechaniker arbeiten an einem Rennwagen; links oben ein gelber Kreis mit weißer Schrift &quot;iX-Workshop&quot;" /></a></p><p>Üben Sie direkt am Code, wie Sie aus spezialisierten KI-Agenten ein eigenes Multiagentensystem aufbauen, das komplexe Aufgaben automatisiert erledigen kann.</p>]]></content>
+    </entry>
+    
+    <entry>
+        <title type="html"><![CDATA[OpenAI vs. Apple: Gegenklage eingereicht, Vorwürfe gegen Apple-Mitarbeiter]]></title>
+        <id>http://heise.de/-11544534</id>
+        <updated>2026-12-02T13:59:00+01:00</updated>
+        <published>2026-12-02T13:59:00+01:00</published>
+        <link href="https://www.heise.de/news/OpenAI-vs-Apple-Gegenklage-eingereicht-Vorwuerfe-gegen-Apple-Mitarbeiter-11544534.html?seite=all"/>
+        <author>
+            <name>Ben Schwan</name>
+        </author>
+        
+        <summary type="html"><![CDATA[Apple zufolge hat OpenAI Mitarbeiter abgeworben, von denen einige Geheiminfos mitgenommen haben sollen. Doch angeblich lief das auch umgekehrt, so OpenAI.]]></summary>
+        <content type="html"><![CDATA[<p><a href="https://www.heise.de/news/OpenAI-vs-Apple-Gegenklage-eingereicht-Vorwuerfe-gegen-Apple-Mitarbeiter-11544534.html?seite=all"><img src="https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/1/4/2/7/sstk-2535045339-warschau-polen-20-september-2024-eine-nahaufnahm-dca43b2101094fbe.jpeg" class="webfeedsFeaturedVisual" alt="OpenAI vs. Apple: Die Klagen ziehen sich hin" /></a></p><p>Apple zufolge hat OpenAI Mitarbeiter abgeworben, von denen einige Geheiminfos mitgenommen haben sollen. Doch angeblich lief das auch umgekehrt, so OpenAI.</p>]]></content>
+    </entry>
+</feed>
